@@ -49,10 +49,17 @@ def stacked_area_axis(axis_shares: pd.DataFrame, axis: str, outdir: Path,
     # pick top N by total share
     totals = pivot.sum(axis=0).sort_values(ascending=False)
     top = totals.head(top_n).index.tolist()
-    other = [c for c in pivot.columns if c not in top]
-    if other:
-        pivot["Other"] = pivot[other].sum(axis=1)
-        pivot = pivot[top + ["Other"]]
+    remainder = [c for c in pivot.columns if c not in top]
+    if remainder:
+        # Fold the remainder into the "Other" band. If "Other" is already a
+        # top-N taxonomy label, merge into the existing column to avoid
+        # duplicate legend entries; otherwise append a new "Other" column.
+        if "Other" in top:
+            pivot["Other"] = pivot["Other"] + pivot[remainder].sum(axis=1)
+            pivot = pivot[top]
+        else:
+            pivot["Other"] = pivot[remainder].sum(axis=1)
+            pivot = pivot[top + ["Other"]]
     else:
         pivot = pivot[top]
 
@@ -77,7 +84,12 @@ def stacked_area_axis(axis_shares: pd.DataFrame, axis: str, outdir: Path,
 
 
 def bump_chart(axis_shares: pd.DataFrame, axis: str, outdir: Path, top_n: int = 10):
-    """Rank changes over time for the top-N labels."""
+    """Rank changes over time for the top-N labels.
+
+    Right-edge labels are de-overlapped: any two labels whose final y-values are
+    closer than a minimum vertical spacing get nudged apart, with a thin
+    connector line drawn from the true endpoint to the offset label position.
+    """
     pivot = axis_shares.pivot_table(
         index=axis, columns="cohort_order", values="share", fill_value=0.0
     )
@@ -92,17 +104,48 @@ def bump_chart(axis_shares: pd.DataFrame, axis: str, outdir: Path, top_n: int = 
 
     fig, ax = plt.subplots(figsize=(12, 7))
     cols = sorted(ranks.columns)
+
+    # Draw the rank lines first, record endpoint metadata for label placement.
+    label_info = []
     for i, label in enumerate(ranks.index):
         ys = [ranks.loc[label, c] for c in cols]
-        ax.plot(cols, ys, marker="o", linewidth=2.2, color=_PALETTE[i % len(_PALETTE)])
-        ax.text(cols[-1], ys[-1], f"  {label}", va="center", fontsize=9,
-                color=_PALETTE[i % len(_PALETTE)])
+        color = _PALETTE[i % len(_PALETTE)]
+        ax.plot(cols, ys, marker="o", linewidth=2.2, color=color)
+        label_info.append({"label": label, "final_y": ys[-1], "color": color})
+
+    # De-overlap in y: iterate ascending (which, with an inverted axis, is
+    # top-to-bottom on screen), nudging down when the gap is too small.
+    min_spacing = 0.75
+    label_info.sort(key=lambda d: d["final_y"])
+    placed = []
+    for info in label_info:
+        y = info["final_y"]
+        if placed and y - placed[-1]["placed_y"] < min_spacing:
+            y = placed[-1]["placed_y"] + min_spacing
+        info["placed_y"] = y
+        placed.append(info)
+
+    x_end = cols[-1]
+    x_off = (cols[-1] - cols[0]) * 0.015  # small horizontal gap for the label
+    for info in placed:
+        if abs(info["placed_y"] - info["final_y"]) > 1e-6:
+            # connector from true endpoint to offset label anchor
+            ax.plot(
+                [x_end, x_end + x_off],
+                [info["final_y"], info["placed_y"]],
+                color=info["color"], linewidth=0.8, alpha=0.55,
+            )
+        ax.text(x_end + x_off, info["placed_y"], f"  {info['label']}",
+                va="center", fontsize=9, color=info["color"])
+
     ax.invert_yaxis()
     ax.set_title(f"Rank over time — top {top_n} {axis.replace('_',' ')}s")
     ax.set_ylabel("Rank (1 = largest share)")
     ax.set_xticks(cols)
     ax.set_xticklabels(batches, rotation=30, ha="right")
     ax.set_yticks(range(1, top_n + 1))
+    # Extend x-axis a hair so labels aren't clipped by tight_layout.
+    ax.set_xlim(cols[0] - 0.1, cols[-1] + (cols[-1] - cols[0]) * 0.22)
     fig.tight_layout()
     fig.savefig(outdir / f"bump_{axis}.png", bbox_inches="tight")
     plt.close(fig)
