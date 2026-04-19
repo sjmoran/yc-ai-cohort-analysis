@@ -1,0 +1,301 @@
+# Multi-axis taxonomy for classifying YC AI startups.
+# Each category has an ordered list of matchers. Matchers are evaluated in priority
+# order (first match wins within an axis). Each matcher is a dict with:
+#   label: category label
+#   any_of: list of keywords — any keyword present in the text fires the matcher
+#   all_of: (optional) list of keywords — all keywords must be present
+#   weight: (optional) score weight — ties broken by weight when multi-label scoring
+#
+# Text searched = company name + tagline + long_description + launch body + tags.
+# Matches are substring, case-insensitive, word-boundary where possible.
+
+# ---------------------------------------------------------------------------
+# End market — what vertical does this company sell into?
+# ---------------------------------------------------------------------------
+end_market:
+  - label: "Healthcare / Biotech"
+    any_of: ["healthcare", "clinic", "clinician", "hospital", "medical ",
+             "medicine", "patient care", "ehr ", "emr ", "pharma", "biotech",
+             "drug discover", "radiolog", "pathology", "oncolog", "nursing",
+             "prior authorization", "payer", "life sciences", "telehealth",
+             "mental health", "therap", "diagnos", "healthtech", "hipaa",
+             "veterinary", "dentist", "dental", "medtech", "clinical trial",
+             "medical record", "physician", "health plan"]
+  - label: "Legal"
+    any_of: ["law firm", "lawyer", "attorney", "paralegal", "litigation",
+             "contract review", "legaltech", "due diligence", "court ",
+             "legal research", "legal work", "legal team", "e-discovery",
+             "corporate law", "contract management", "general counsel"]
+  - label: "Financial Services / Fintech"
+    any_of: ["fintech", "banking", "lending", "loan ", "mortgage", "insuranc",
+             "underwrit", "payments ", "credit risk", "trading", "hedge fund",
+             "wealth", "accounting", "bookkeeping", "tax filing", "tax prep",
+             "financial audit", "accounts payable", "accounts receivable",
+             "ap automation", "invoice processing", "financial services",
+             "kyc ", "aml ", "fraud detection", "treasury", "brokerage",
+             "capital markets", "asset manager", "asset management",
+             "portfolio", "fund administration", "fp&a", "cfo team"]
+  - label: "Developer Tools"
+    any_of: ["devtool", "for engineers", "for developers", "ci/cd",
+             "code review", "code editor", "debugger", "pull request",
+             "software engineer", "programming language", "devops", "sre ",
+             "observability platform", "codebase", "coding agent",
+             "build system", "package manager", "unit test"]
+  - label: "Security"
+    any_of: ["cybersecurity", "security team", "soc 2 compliance", "siem",
+             "infosec", "penetration test", "pentest", "red team", "blue team",
+             "vulnerabilit", "threat intel", "malware", "phishing",
+             "endpoint security", "application security", "appsec", "ciso",
+             "security operations", "cloud security", "identity security"]
+  - label: "Education"
+    any_of: ["edtech", "students ", "teachers ", "tutoring", "tutor for",
+             "classroom", "curriculum", "k-12", "higher education",
+             "schools ", "language learning", "sat prep", "test prep",
+             "online course", "educational content", "lessons ",
+             "grading", "school district", "homework"]
+  - label: "Sales / Marketing"
+    any_of: ["sales team", "sdr", "outbound", "prospecting", "crm ",
+             "salesforce", "lead generation", "cold email", "email marketing",
+             "advertis", "seo ", "content marketing", "growth marketing",
+             "go-to-market", "sales rep", "account executive", "ae ", "bdr",
+             "revenue team", "revenue operations", "revops", "marketing team",
+             "ads ", "ad campaign", "ppc", "demand gen", "ecommerce marketing"]
+  - label: "Customer Support"
+    any_of: ["customer support", "customer service", "customer success",
+             "helpdesk", "help desk", "support ticket", "zendesk", "intercom",
+             "contact center", "call center"]
+  - label: "HR / Recruiting"
+    any_of: ["recruit", "hiring", "applicant", "ats", "hr team", "payroll",
+             "onboarding", "talent acquisition", "workforce", "people ops"]
+  - label: "Operations / Back Office"
+    any_of: ["back office", "operations team", "ops team", "internal tools",
+             "procurement", "supply planning", "business operations"]
+  - label: "Manufacturing / Industrial"
+    any_of: ["manufactur", "factory", "factories", "industrial", "plc ",
+             "cnc", "machining", "automation factory", "robotics factory",
+             "warehouse automation", "shop floor"]
+  - label: "Logistics / Supply Chain"
+    any_of: ["logistics", "supply chain", "freight", "trucking", "shipping",
+             "fleet", "warehouse", "last mile", "3pl", "customs"]
+  - label: "Real Estate / Construction"
+    any_of: ["real estate", "construction", "architecture firm", "proptech",
+             "property management", "contractor", "subcontractor", "blueprint"]
+  - label: "Government / Public Sector"
+    any_of: ["government", "public sector", "fedramp", "defense", "military",
+             "intelligence community", "municipal", "federal agency", "gov ",
+             "state government", "dod ", "doj "]
+  - label: "Consumer"
+    any_of: ["consumer app", "for consumers", "everyday users", "social app",
+             "dating app", "fitness app", "family ", "parents", "relationship",
+             "chatbot friend", "companion app"]
+  - label: "AI Infrastructure"
+    any_of: ["llm infrastructure", "model hosting", "inference platform",
+             "gpu cluster", "fine-tuning platform", "vector database",
+             "retrieval infrastructure", "eval platform", "observability for llm",
+             "agent framework", "agent infrastructure", "ml infrastructure",
+             "llm gateway", "serving platform for models", "foundation model platform"]
+  - label: "Horizontal / Multi-industry"
+    any_of: ["any business", "every company", "for any team", "across industries",
+             "for all teams", "every team", "general-purpose", "any workflow",
+             "for every team", "for every company", "any company", "any team"]
+
+# ---------------------------------------------------------------------------
+# Product layer — what layer of the stack?
+# ---------------------------------------------------------------------------
+product_layer:
+  - label: "Infrastructure / Tooling"
+    any_of: ["infrastructure", "inference", "gpu", "vector database",
+             "fine-tuning", "rag framework", "agent framework", "orchestration layer",
+             "deployment platform", "model ops", "mlops", "llm gateway",
+             "prompt management", "serving platform"]
+  - label: "Data Layer"
+    any_of: ["data pipeline", "data platform", "etl", "elt", "data warehouse",
+             "data catalog", "data quality", "labeling", "synthetic data",
+             "annotation", "training data", "feature store"]
+  - label: "Evaluation / Observability"
+    any_of: ["eval", "evaluation", "benchmark", "observability", "tracing",
+             "monitoring llm", "llm monitoring", "guardrail", "red team",
+             "safety layer", "testing for llm"]
+  - label: "Agent Platform"
+    any_of: ["agent platform", "agent builder", "build agents", "deploy agents",
+             "multi-agent", "agentic platform"]
+  - label: "Vertical Model / Domain Model"
+    any_of: ["foundation model for", "domain-specific model", "specialized model",
+             "trained on medical", "trained on legal", "trained on financial",
+             "vertical llm", "specialized llm"]
+  - label: "Services-with-Software"
+    any_of: ["done for you", "managed service", "we handle", "fully managed",
+             "white-glove", "outsourced to us", "we do it for you",
+             "ai-native agency", "ai-native firm", "ai-native service"]
+  - label: "System of Record / Full Stack Replacement"
+    any_of: ["system of record", "replace your", "end-to-end platform",
+             "full-stack replacement", "replaces salesforce", "replaces your crm",
+             "replaces your erp", "replaces your ats", "replaces sap"]
+  - label: "Workflow Automation"
+    any_of: ["workflow", "automat", "orchestrat", "end-to-end process",
+             "business process", "operational process", "rpa"]
+  - label: "Application"
+    any_of: ["app for", "platform for", "tool for", "software for",
+             "dashboard", "copilot for", "assistant for"]
+
+# ---------------------------------------------------------------------------
+# Core AI pattern — what is the primary AI product shape?
+# ---------------------------------------------------------------------------
+ai_pattern:
+  - label: "Voice AI"
+    any_of: ["voice ai", "voice agent", "phone call", "voice assistant",
+             "speech-to-text", "text-to-speech", "tts", "stt", "voicebot",
+             "ai phone", "ai voice", "call center ai", "ivr"]
+  - label: "Robotics / Embodied AI"
+    any_of: ["robot", "robotic", "drone", "autonomous vehicle", "self-driving",
+             "embodied", "humanoid", "manipulation", "end-effector"]
+  - label: "Document AI"
+    any_of: ["document ai", "pdf", "ocr ", "extract from document",
+             "invoice extraction", "contract extraction", "parse document",
+             "form extraction", "idp ", "intelligent document"]
+  - label: "Search / Retrieval / Knowledge"
+    any_of: ["retrieval", "rag ", "semantic search", "knowledge base",
+             "knowledge graph", "ask questions over", "chat with your data",
+             "enterprise search", "vector search"]
+  - label: "Evaluation / Testing / Observability"
+    any_of: ["evaluation", "llm eval", "benchmark", "observability", "tracing",
+             "monitor llm", "llm monitoring", "guardrails", "red team",
+             "safety testing", "testing for llm"]
+  - label: "Fine-tuning / Hosting / Model Ops"
+    any_of: ["fine-tune", "fine tuning", "pretrain", "train your own model",
+             "inference platform", "model hosting", "gpu cluster",
+             "distillation", "quantization"]
+  - label: "Multimodal"
+    any_of: ["multimodal", "vision language", "vlm ", "image and text",
+             "image + text", "video understanding", "video + language"]
+  - label: "Forecasting / Decision Support"
+    any_of: ["forecast", "prediction", "decision support", "optimiz",
+             "recommend", "scheduling", "planning ai", "anomaly detect"]
+  - label: "Autonomous Agent"
+    any_of: ["autonomous agent", "autonomous ai", "agents that", "ai agent",
+             "agentic", "end-to-end autonomous", "self-serve agent",
+             "ai employee", "ai worker", "digital worker", "ai sdr",
+             "ai analyst", "ai engineer", "ai recruiter", "ai researcher"]
+  - label: "Human-in-the-Loop Workflow"
+    any_of: ["human in the loop", "human-in-the-loop", "hitl",
+             "human approval", "with human review", "human oversight",
+             "reviewed by humans", "human + ai"]
+  - label: "Copilot"
+    any_of: ["copilot", "co-pilot", "assistant for", "ai assistant",
+             "suggests", "autocomplete"]
+  - label: "Applied AI / General Application"
+    any_of: ["ai platform", "ai tool", "ai for", "with ai", "using ai",
+             "powered by ai", "ai-powered", "ai app", "ai workspace",
+             "ai-native", "generative ai", "gen ai", "llm-powered"]
+
+# ---------------------------------------------------------------------------
+# Buyer — who is writing the check?
+# ---------------------------------------------------------------------------
+buyer:
+  - label: "Government"
+    any_of: ["government", "federal agency", "public sector", "fedramp",
+             "defense", "military", "dod "]
+  - label: "Enterprise"
+    any_of: ["enterprise", "fortune 500", "fortune 1000", "large organization",
+             "global 2000", "multinational", "sso ", "saml", "on-prem",
+             "on prem", "vpc", "private deployment", "dedicated tenant",
+             "soc 2", "iso 27001", "regulated enterprise"]
+  - label: "Developer"
+    any_of: ["developer", "engineer", "for engineers", "for developers",
+             "sdk", "api-first", "api first", "open source library"]
+  - label: "Prosumer"
+    any_of: ["prosumer", "creator", "freelancer", "solopreneur", "indie"]
+  - label: "Consumer"
+    any_of: ["consumer", "everyday user", "for everyone", "d2c ",
+             "dtc ", "individuals", "personal use"]
+  - label: "Mid-market / SMB"
+    any_of: ["smb", "small business", "mid-market", "midmarket", "mid market",
+             "small team", "startup team", "smbs"]
+
+# ---------------------------------------------------------------------------
+# Wedge / GTM archetype — how does the company break in?
+# ---------------------------------------------------------------------------
+wedge:
+  - label: "AI-native service replacement"
+    any_of: ["ai-native firm", "ai-native agency", "ai accounting firm",
+             "ai law firm", "ai-native consulting", "we replace the firm",
+             "done for you", "done-for-you", "fully managed service",
+             "ai-native service", "white-glove", "we handle the whole",
+             "outsource to us", "we run your", "managed offering",
+             "bookkeeping firm", "virtual cfo", "virtual accountant",
+             "replaces your agency", "replaces your firm"]
+  - label: "Replaces outsourced labor / BPO"
+    any_of: ["replace bpo", "instead of bpo", "replace outsource",
+             "instead of outsourcing", "replace offshore", "replaces virtual assistant",
+             "replaces va ", "replaces analyst team", "ai instead of hiring",
+             "eliminate headcount", "headcount reduction",
+             "ai sdr", "ai analyst", "ai recruiter", "ai accountant",
+             "ai paralegal", "ai worker", "digital worker", "ai employee",
+             "ai agent instead of", "replaces analysts", "replaces recruiters",
+             "replaces paralegals", "replaces support agents",
+             "replaces customer service"]
+  - label: "System-of-record displacement"
+    any_of: ["replace your crm", "replace salesforce", "replace your erp",
+             "replaces sap", "replace your ats", "replaces workday",
+             "replaces epic", "replaces cerner", "system of record",
+             "replace your system of record", "end-to-end platform for",
+             "full stack replacement", "replace your legacy"]
+  - label: "Compliance-heavy wedge"
+    any_of: ["hipaa", "soc 2", "fedramp", "iso 27001", "gdpr",
+             "pci ", "compliance-first", "regulated industry",
+             "audit trail", "compliance automation", "audit-ready",
+             "compliance ready"]
+  - label: "API-first"
+    any_of: ["api-first", "api first", "developer api", "rest api for",
+             "sdk for", "building block", "api for developers",
+             "primitives for", "api platform", "public api",
+             "one api", "openapi"]
+  - label: "Sits on top of existing SaaS"
+    any_of: ["works with your existing", "integrates with salesforce",
+             "integrates with your crm", "layers on top of", "sits on top of",
+             "augments your existing", "your existing stack",
+             "your existing tools", "plugs into your", "works on top of",
+             "on top of your existing", "add-on for", "extension of your"]
+  - label: "Internal productivity tool"
+    any_of: ["internal productivity", "internal tool", "employee productivity",
+             "internal efficiency", "internal workflow"]
+  - label: "Vertical SaaS replacement"
+    any_of: ["replace your legacy", "replaces legacy software",
+             "modern alternative to", "ai-native alternative to",
+             "ai-native replacement for", "next-generation erp",
+             "next-generation crm"]
+  - label: "Starts with one workflow, expands later"
+    any_of: ["starting with", "we start with", "we begin with",
+             "first product", "wedge into", "initial workflow",
+             "starting point", "expand into", "expanding to",
+             "starts with", "beginning with"]
+
+# ---------------------------------------------------------------------------
+# Binary signals — feature flags for later trend analysis
+# ---------------------------------------------------------------------------
+binary_signals:
+  mentions_agents:       ["agent", "agentic", "autonomous"]
+  mentions_copilot:      ["copilot", "co-pilot", "assistant"]
+  mentions_workflow:     ["workflow", "business process", "end-to-end process"]
+  mentions_automation:   ["automat", "automate", "automates"]
+  mentions_compliance:   ["hipaa", "soc 2", "fedramp", "iso 27001", "gdpr", "pci", "sox ", "compliance"]
+  mentions_security:     ["security", "secure", "encryption", "zero-trust"]
+  mentions_on_prem:      ["on-prem", "on prem", "self-hosted", "air-gapped", "airgapped"]
+  mentions_private:      ["private deployment", "vpc", "dedicated tenant", "private cloud"]
+  mentions_voice:        ["voice", "speech", "phone call", "tts", "stt"]
+  mentions_multimodal:   ["multimodal", "vision language", "vlm"]
+  mentions_eval:         ["eval", "evaluation", "benchmark", "observability", "tracing"]
+  mentions_finetune:     ["fine-tune", "fine tuning", "finetune", "train your own"]
+  mentions_rag:          ["rag", "retrieval", "vector database", "semantic search"]
+  mentions_enterprise:   ["enterprise", "fortune 500", "fortune 1000"]
+  mentions_smb:          ["smb", "small business", "mid-market"]
+  mentions_api:          ["api", "sdk", "developer"]
+  mentions_replace_job:  ["replaces analysts", "replaces sdr", "replaces recruiter",
+                          "replaces paralegal", "replaces accountant", "replaces agent",
+                          "ai sdr", "ai analyst", "ai recruiter", "ai paralegal",
+                          "ai accountant", "ai engineer", "ai researcher"]
+  regulated_industry:    ["hipaa", "fdic", "occ ", "fda ", "finra", "sec ", "ftc ",
+                          "insurance", "banking", "pharmaceutical", "clinical",
+                          "healthcare", "legal", "law firm", "government",
+                          "defense", "financial services", "regulated"]
+  # "vertical" vs "horizontal" is inferred post-hoc in classifier

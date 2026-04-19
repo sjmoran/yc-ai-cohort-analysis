@@ -1,0 +1,1015 @@
+company_name,yc_batch,cohort_order,is_ai,end_market,product_layer,ai_pattern,tagline,initial_wedge,target_workflow,likely_expansion
+GovernGPT,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,The RFP Platform Asset Managers Adopt,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Yenmo,Winter 2024,0,False,Financial Services / Fintech,Application,Other,Secured consumer lending in India,,,
+jo,Winter 2024,0,True,HR / Recruiting,Infrastructure / Tooling,Forecasting / Decision Support,jo is a voice-first digital personality that works alongside you…,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Onyx,Winter 2024,0,True,Sales / Marketing,Evaluation / Observability,Search / Retrieval / Knowledge,Open Source AI Chat,Onboarding automation,onboarding,broader HR ops
+Lantern,Winter 2024,0,True,Developer Tools,Infrastructure / Tooling,Search / Retrieval / Knowledge,Postgres vector database extension to build AI applications,,,
+Driver,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,Context for Codebases,Onboarding automation,onboarding,broader HR ops
+Gumloop,Winter 2024,0,True,Education,Workflow Automation,Autonomous Agent,A no-code platform for automating workflows with AI,,,
+Event Horizon Labs,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Search / Retrieval / Knowledge,AI-native hedge fund using agents to invest the way humans do—at scale,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Upsolve AI,Winter 2024,0,True,Customer Support,Workflow Automation,Applied AI / General Application,Embed GenBI in Your SaaS App,,,
+Navier AI,Winter 2024,0,True,Manufacturing / Industrial,Workflow Automation,Autonomous Agent,Agent-Driven Engineering,,,
+DryMerge,Winter 2024,0,True,Sales / Marketing,Workflow Automation,Autonomous Agent,AI that updates your CRM for you,Forecasting tool,forecast|scheduling,decision support platform
+Relari,Winter 2024,0,True,Financial Services / Fintech,Infrastructure / Tooling,Forecasting / Decision Support,AI Agent Builder for Software 3.0,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Tesseral,Winter 2024,0,True,Financial Services / Fintech,Infrastructure / Tooling,Autonomous Agent,The open source platform for managing identity in business software,Security tool,security|pentest|red team,broader cyber ops platform
+RadMate AI,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Copilot,Copilot for radiologists,,,
+Scritch,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Voice AI,AI operating system for veterinary care,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Legora (formerly Leya),Winter 2024,0,True,Legal,Workflow Automation,Applied AI / General Application,The AI workspace for lawyers,,,
+ego,Winter 2024,0,True,Other,Infrastructure / Tooling,Applied AI / General Application,"Character AI + Roblox :persistent, sapient AI characters in 3D worlds ",Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Stitch Technologies,Winter 2024,0,False,Other,Application,Other,-,,,
+PurplePages,Winter 2024,0,True,Real Estate / Construction,Workflow Automation,Copilot,Purple is an AI agent for online local marketplace transactions.,Forecasting tool,forecast|scheduling,decision support platform
+Greptile,Winter 2024,0,True,Developer Tools,Workflow Automation,Applied AI / General Application,AI code review agent with complete context of your codebase,Code review copilot,code review,broader dev workflow orchestration
+Ubicloud,Winter 2024,0,True,Other,Infrastructure / Tooling,Forecasting / Decision Support,Open source alternative to AWS,,,
+Happenstance,Winter 2024,0,True,Other,Application,Applied AI / General Application,People search powered by AI,,,
+Duckie,Winter 2024,0,True,Customer Support,Workflow Automation,Search / Retrieval / Knowledge,Build AI Support Agents in Minutes,Support copilot,support ticket|customer support,full customer support automation
+ion design,Winter 2024,0,True,Developer Tools,Application,Forecasting / Decision Support,We built the 1st Autonomous AI Product Designer,Onboarding automation,onboarding,broader HR ops
+Maihem,Winter 2024,0,True,Manufacturing / Industrial,Evaluation / Observability,Robotics / Embodied AI,Adaptive AI welding robots for manufacturers of any scale,Model infra,fine-tune|model hosting|inference platform,vertical model product
+Sonia,Winter 2024,0,True,Healthcare / Biotech,Application,Other,AI Therapy,,,
+Kabilah,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Applied AI / General Application,Pioneering Generative AI for Nursing,,,
+Tracecat,Winter 2024,0,True,Other,Workflow Automation,Autonomous Agent,All-in-one AI automation platform for security and IT teams,Security tool,security|pentest|red team,broader cyber ops platform
+Precip,Winter 2024,0,True,Other,Application,Other,High precision AI weather models,,,
+Nuanced,Winter 2024,0,True,Developer Tools,Application,Copilot,Nuanced makes AI coding agents and tools smarter with static analysis.,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Maia,Winter 2024,0,True,Healthcare / Biotech,Application,Forecasting / Decision Support,AI relationship app that keeps couples together,,,
+Andon Labs,Winter 2024,0,True,Other,Evaluation / Observability,Other,Autonomous organizations without humans in the loop,LLM evals,eval|evaluation,observability + governance layer
+Reducto,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Document AI,The most accurate API to parse documents,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Momentic,Winter 2024,0,True,Developer Tools,Workflow Automation,Applied AI / General Application,The AI-native automated testing platform,Onboarding automation,onboarding,broader HR ops
+Tuesday Lab,Winter 2024,0,True,Other,Application,Robotics / Embodied AI,Delightful robots,,,
+Tile,Winter 2024,0,True,Government / Public Sector,Workflow Automation,Fine-tuning / Hosting / Model Ops,AI-first notebook for building operational data apps,Model infra,fine-tune|model hosting|inference platform,vertical model product
+Newton,Winter 2024,0,True,Healthcare / Biotech,Agent Platform,Voice AI,AI-powered phone platform for dentists,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Quary,Winter 2024,0,True,Financial Services / Fintech,Data Layer,Other,The first in-browser analytics engineering platform,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+malibou,Winter 2024,0,False,Developer Tools,Application,Other,the first all-in-one payroll and HR software for French SMBs,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Alex,Winter 2024,0,True,HR / Recruiting,Workflow Automation,Autonomous Agent,Your AI recruiter for interviewing and identifying the best talent,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Lumen Payments,Winter 2024,0,True,Financial Services / Fintech,Application,Other,Fastest way to implement payments in your product.,,,
+nCompass Technologies,Winter 2024,0,True,Other,Infrastructure / Tooling,Forecasting / Decision Support,Deploy hardware accelerated AI models with only one line of code,,,
+"Argon AI, Inc.",Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Applied AI / General Application,AI for Pharma Intelligence ,,,
+Mango Health,Winter 2024,0,True,Healthcare / Biotech,Application,Forecasting / Decision Support,AI Therapy for OCD,Forecasting tool,forecast|scheduling,decision support platform
+Garage,Winter 2024,0,True,Logistics / Supply Chain,Workflow Automation,Applied AI / General Application,Building the marketplace that powers America’s most essential assets,,,
+Buster,Winter 2024,0,True,Developer Tools,Evaluation / Observability,Autonomous Agent,AI platform for analytics engineering,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+DGI Apparel,Winter 2024,0,False,Logistics / Supply Chain,Application,Other,Expedia for ordering blank apparel,,,
+Aidy,Winter 2024,0,True,Healthcare / Biotech,Data Layer,Other,Mobile app helping people better manage chronic health conditions,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Pivot Robotics,Winter 2024,0,True,Manufacturing / Industrial,Agent Platform,Robotics / Embodied AI,AI for Robot Arms in Factories,,,
+Fractal Labs,Winter 2024,0,True,Other,Application,Other,,,,
+Agentic Labs,Winter 2024,0,True,Developer Tools,Workflow Automation,Autonomous Agent,AI system design tools for dev teams,,,
+Carousel Technologies,Winter 2024,0,True,Financial Services / Fintech,Application,Copilot,AI Assistant for Excel,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Basalt,Winter 2024,0,False,Government / Public Sector,Infrastructure / Tooling,Voice AI,Constellations as a Service,Security tool,security|pentest|red team,broader cyber ops platform
+Leaping,Winter 2024,0,True,Developer Tools,Workflow Automation,Copilot,Automate bug resolution,,,
+MathDash,Winter 2024,0,False,Education,Application,Other,Learning Platform for Math Competitions,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Assembly,Winter 2024,0,False,Customer Support,Application,Other,Build Magical Customer Experiences,,,
+Avery,Winter 2024,0,True,Real Estate / Construction,Workflow Automation,Search / Retrieval / Knowledge,AI Contact Center for Residential Property Managers,,,
+Patchwork,Winter 2024,0,True,Horizontal / Multi-industry,System of Record / Full Stack Replacement,Search / Retrieval / Knowledge,Your team’s AI powered communication tool,,,
+PointOne,Winter 2024,0,True,Legal,Workflow Automation,Other,Automated time tracking and billing for law firms.,,,
+Paradigm,Winter 2024,0,True,Other,Workflow Automation,Autonomous Agent,A reimagined workspace with AI at its core,,,
+Arini,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Voice AI,AI receptionist for dentists,Support copilot,support ticket|customer support,full customer support automation
+FurtherAI,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,AI Workforce for the Insurance Industry,Claims processing,claims,broader healthcare admin platform
+ROE,Winter 2024,0,True,Financial Services / Fintech,Infrastructure / Tooling,Applied AI / General Application,AI for risk and compliance,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+SuretyNow,Winter 2024,0,False,Financial Services / Fintech,Application,Other,The Modern Surety Bond Platform,,,
+Octolane AI,Winter 2024,0,True,Sales / Marketing,Application,Robotics / Embodied AI,Self-Driving AI CRM,,,
+Artisan,Winter 2024,0,True,Sales / Marketing,Infrastructure / Tooling,Copilot,"AI employees called Artisans, starting with an AI BDR",AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Eggnog,Winter 2024,0,True,Other,Application,Copilot,Youtube for AI-generated content,,,
+Greenboard,Winter 2024,0,True,Financial Services / Fintech,Infrastructure / Tooling,Applied AI / General Application,Modern OS for the financial back office. ,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Ecliptor,Winter 2024,0,True,Other,Application,Other,AI and Embeddings. ,,,
+Trellis AI,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Document AI,AI for streamlining healthcare paperwork,Prior auth automation,prior authorization|prior auth,broader payer/provider ops
+Topo,Winter 2024,0,True,Sales / Marketing,Workflow Automation,Search / Retrieval / Knowledge,AI Agents for outbound working by your side,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Verse Therapy,Winter 2024,0,True,Healthcare / Biotech,Application,Forecasting / Decision Support,Connecting All Ages with Speech Language Pathologists,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+TokenOwl,Winter 2024,0,True,Financial Services / Fintech,Application,Other,AI portfolio tools for the next generation of finance,,,
+Yoneda Labs,Winter 2024,0,True,Healthcare / Biotech,Vertical Model / Domain Model,Forecasting / Decision Support,Foundation Model for Chemical Manufacturing,,,
+SynsoryBio,Winter 2024,0,False,Healthcare / Biotech,Application,Other,"""If-then"" conditional logic for protein drugs",,,
+Copper Health,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Applied AI / General Application,Modern patient engagement and remote therapeutic monitoring platform,,,
+Blume Benefits,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Copilot,The AI copilot for health insurance brokers.,Claims processing,claims,broader healthcare admin platform
+atopile,Winter 2024,0,True,Developer Tools,Workflow Automation,Copilot,We make tools to design electronics circuit boards with code,,,
+PartnerHQ,Winter 2024,0,False,Sales / Marketing,Application,Other,A marketplace for B2B businesses to buy warm intros. ,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Tusk,Winter 2024,0,True,Developer Tools,Workflow Automation,Copilot,AI agent that generates unit and integration tests,Code review copilot,code review,broader dev workflow orchestration
+Engines,Winter 2024,0,True,Developer Tools,Infrastructure / Tooling,Applied AI / General Application,Setup any repo with one command,,,
+OneGrep,Winter 2024,0,True,Developer Tools,Infrastructure / Tooling,Search / Retrieval / Knowledge,AI Agent for DevOps Workflow Automation,Knowledge chatbot,knowledge base|ask questions over,enterprise search / knowledge layer
+Selera Medical,Winter 2024,0,False,Healthcare / Biotech,Application,Other,"One-time, device-based treatment for heart failure",,,
+Lucite,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,Supercharging Insurance Brokers & Advisors,Claims processing,claims,broader healthcare admin platform
+Attunement,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Forecasting / Decision Support,"We automate compliance for behavioral health, saving clinicians hours…",Document extraction,document|invoice extraction|ocr,broader BPO replacement
+CloudCruise,Winter 2024,0,True,HR / Recruiting,Workflow Automation,Applied AI / General Application,The developer platform for fast and reliable browser agents,Onboarding automation,onboarding,broader HR ops
+StarJar,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Other,Starjar automates inbound document processing workflows for hospitals,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Meticulate,Winter 2024,0,True,Sales / Marketing,Application,Applied AI / General Application,Making it easy for B2B sales teams to send stellar outbound,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Celest,Winter 2024,0,False,Developer Tools,Infrastructure / Tooling,Forecasting / Decision Support,The Vercel of Flutter,,,
+Glimmer,Winter 2024,0,True,Legal,Data Layer,Applied AI / General Application,AI search for massive PDFs,Claims processing,claims,broader healthcare admin platform
+Zaymo,Winter 2024,0,False,Sales / Marketing,Application,Other,Interactive email builder for ecommerce brands,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+PromptArmor,Winter 2024,0,True,Security,Application,Applied AI / General Application,LLM Security and Compliance,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Keywords AI,Winter 2024,0,True,Developer Tools,Evaluation / Observability,Evaluation / Testing / Observability,The AI gateway with built-in observability & evals,LLM evals,eval|evaluation,observability + governance layer
+OmniAI,Winter 2024,0,True,Financial Services / Fintech,Data Layer,Document AI,AI Agents for Commercial Lending,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Guide Labs,Winter 2024,0,True,Healthcare / Biotech,Application,Autonomous Agent,Interpretable AI models and agents,,,
+Speck,Winter 2024,0,True,Developer Tools,Workflow Automation,Robotics / Embodied AI,AI Notetaker that automates all your admin work,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Pillar,Winter 2024,0,True,Customer Support,Workflow Automation,Copilot,The Intelligent Help Center,Support copilot,support ticket|customer support,full customer support automation
+LemonSlice,Winter 2024,0,True,Other,Application,Voice AI,Give your voice agents a face,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Decipher AI,Winter 2024,0,True,Developer Tools,Workflow Automation,Autonomous Agent,QA agents that write tests 10x faster with zero maintenance,,,
+Toolify,Winter 2024,0,True,Operations / Back Office,Application,Applied AI / General Application,Build internal tools with AI,,,
+Scout,Winter 2024,0,True,Sales / Marketing,Application,Other,AI insights for consumer products,,,
+Consul,Winter 2024,0,False,Financial Services / Fintech,Application,Other,The Stablecoin Payouts Platform,,,
+Clarion,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,The AI communication layer for healthcare,Forecasting tool,forecast|scheduling,decision support platform
+Tamarind Bio,Winter 2024,0,True,Healthcare / Biotech,Infrastructure / Tooling,Forecasting / Decision Support,Easy to use computational biology tools for drug discovery,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+14.ai,Winter 2024,0,True,Customer Support,Workflow Automation,Autonomous Agent,AI Customer Service Platform and BPO for Your B2C Business,Support copilot,support ticket|customer support,full customer support automation
+InQuery,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Voice AI,Intelligent Medical Record Reviews,Claims processing,claims,broader healthcare admin platform
+Infinity,Winter 2024,0,False,Financial Services / Fintech,Application,Other,Business banking for cross-border SMBs & Startups,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+PandasAI,Winter 2024,0,True,Other,Application,Other,PandasAI is an open-source conversational data analysis platform with…,,,
+sync.,Winter 2024,0,True,Other,Workflow Automation,Fine-tuning / Hosting / Model Ops,AI lipsync tool for video content creators,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Vibrant Labs,Winter 2024,0,True,Other,Evaluation / Observability,Evaluation / Testing / Observability,RL environments for long horizon AI Agents,LLM evals,eval|evaluation,observability + governance layer
+Parallel,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,AI agents for healthcare admin,,,
+Aether,Winter 2024,0,True,Sales / Marketing,Workflow Automation,Applied AI / General Application,AI sales platform for home services,Model infra,fine-tune|model hosting|inference platform,vertical model product
+Firebender,Winter 2024,0,True,Developer Tools,Workflow Automation,Copilot,Most powerful coding agent for Android engineers,LLM evals,eval|evaluation,observability + governance layer
+Resonance,Winter 2024,0,True,Sales / Marketing,Workflow Automation,Forecasting / Decision Support,Self-improving content bank for marketing,Onboarding automation,onboarding,broader HR ops
+crmCopilot,Winter 2024,0,True,Sales / Marketing,Workflow Automation,Copilot,Give Salesforce the AI upgrade it deserves,Onboarding automation,onboarding,broader HR ops
+phospho,Winter 2024,0,True,Developer Tools,Services-with-Software,Robotics / Embodied AI,Give brains to robots,,,
+Centralize,Winter 2024,0,True,Sales / Marketing,Workflow Automation,Applied AI / General Application,The AI-powered deal collaboration platform for high ACV revenue teams,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Salvy,Winter 2024,0,True,Financial Services / Fintech,Application,Applied AI / General Application,Mobile carrier for businesses in Brazil,,,
+Aedilic,Winter 2024,0,True,HR / Recruiting,Infrastructure / Tooling,Robotics / Embodied AI,Open-Source AI-generated image/deepfake detection,Onboarding automation,onboarding,broader HR ops
+Open,Winter 2024,0,True,Customer Support,Workflow Automation,Applied AI / General Application,Enterprise AI customer support,Support copilot,support ticket|customer support,full customer support automation
+Wuri,Winter 2024,0,True,Other,Application,Applied AI / General Application,"App to read fiction stories as visual novels with images, videos,…",,,
+Pythagora,Winter 2024,0,True,HR / Recruiting,Workflow Automation,Search / Retrieval / Knowledge,Worlds first all-in-one AI development platform.,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Solari AI,Winter 2024,0,True,Developer Tools,Infrastructure / Tooling,Evaluation / Testing / Observability,Gives non-technical team members agents that work right out of the box,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Dime,Winter 2024,0,True,Healthcare / Biotech,Data Layer,Robotics / Embodied AI,Dime automates administrative busywork at healthcare clinics,Forecasting tool,forecast|scheduling,decision support platform
+Ellipsis,Winter 2024,0,True,Developer Tools,Evaluation / Observability,Other,AI code reviews & bug fixes,Code review copilot,code review,broader dev workflow orchestration
+Metofico,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Applied AI / General Application,No Code Data Analysis for Life Science Research,,,
+Draftaid,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,Go from 3D models to CAD drawings using AI,Security tool,security|pentest|red team,broader cyber ops platform
+CodeAnt AI,Winter 2024,0,True,Developer Tools,Evaluation / Observability,Evaluation / Testing / Observability,AI Code Health Platform,Code review copilot,code review,broader dev workflow orchestration
+Astro Mechanica,Winter 2024,0,False,Manufacturing / Industrial,Application,Other,Supersonics for the new Jet Age,,,
+Browser Buddy,Winter 2024,0,True,Other,Application,Forecasting / Decision Support,A recommendation system for great Internet writing,,,
+Sagaland,Winter 2024,0,True,Other,Application,Other,Interactive Fiction,,,
+Bilanc,Winter 2024,0,True,Developer Tools,Application,Applied AI / General Application,AI-Powered Engineering Productivity,PR review assistant,pull request|pr review,broader dev workflow orchestration
+Superagent,Winter 2024,0,True,Developer Tools,Infrastructure / Tooling,Autonomous Agent,Red teaming for AI agents,Security tool,security|pentest|red team,broader cyber ops platform
+Preloop,Winter 2024,0,True,Developer Tools,Infrastructure / Tooling,Evaluation / Testing / Observability,Translate your experimental scripts into production ML services,Security tool,security|pentest|red team,broader cyber ops platform
+Carma,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Voice AI,The AI Operating System For Modern Fleets.,,,
+Toma,Winter 2024,0,True,Sales / Marketing,Workflow Automation,Autonomous Agent,AI for Underserved Industries,Support copilot,support ticket|customer support,full customer support automation
+Tensorfuse,Winter 2024,0,True,Other,Infrastructure / Tooling,Other,Run serverless GPUs on your own cloud,,,
+Trieve,Winter 2024,0,True,Developer Tools,Infrastructure / Tooling,Search / Retrieval / Knowledge,"All-in-one API for search, RAG, & recommendations",Model infra,fine-tune|model hosting|inference platform,vertical model product
+Conduit,Winter 2024,0,True,Customer Support,Workflow Automation,Autonomous Agent,Conversational AI agents for Customer Service.,Agent builder,deploy agents|agent platform|build agents,horizontal agent infrastructure
+Elodin,Winter 2024,0,False,Sales / Marketing,Infrastructure / Tooling,Robotics / Embodied AI,Unified flight software and hardware for the mission of tomorrow,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Soundry AI,Winter 2024,0,True,Other,Data Layer,Copilot,Professional Quality AI Music Creation,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Aftercare,Winter 2024,0,True,Other,Workflow Automation,Applied AI / General Application,Conversational AI surveys with intelligent follow-up questions,,,
+Shiboleth,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Forecasting / Decision Support,Shiboleth automates lending compliance for financial institutions…,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Hazel,Winter 2024,0,True,Education,Evaluation / Observability,Applied AI / General Application,AI-enabled procurement for government,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Andy AI,Winter 2024,0,True,Healthcare / Biotech,Application,Robotics / Embodied AI,Faster clinical documentation for home health nurses,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Delve,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Other,AI that makes compliance effortless,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+OffDeal,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,AI-native investment bank for small businesses,,,
+Abel,Winter 2024,0,True,Legal,Workflow Automation,Document AI,Transforming document review for litigation teams,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Voicepanel,Winter 2024,0,True,HR / Recruiting,Data Layer,Forecasting / Decision Support,AI agents for customer research,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Opencall.ai,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Voice AI,AI Workforce for Services Businesses,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Clarum,Winter 2024,0,True,Financial Services / Fintech,Evaluation / Observability,Evaluation / Testing / Observability,"Investment Due Diligence & Research, Accelerated by AI.",Due diligence automation,due diligence,broader M&A/legal ops
+EdgeTrace,Winter 2024,0,True,HR / Recruiting,Application,Other,Describe It. Find It. Act On It.,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Manifold Freight,Winter 2024,0,True,Logistics / Supply Chain,Workflow Automation,Voice AI,Aggregating Spot Freight Opportunities for Carriers,,,
+ProSights,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,ProSights is an AI-native data extraction tool for financial…,,,
+Centauri AI,Winter 2024,0,True,Financial Services / Fintech,Application,Applied AI / General Application,The Modern ETL and Data Science Platform for Finance,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Chunkr,Winter 2024,0,True,Healthcare / Biotech,Evaluation / Observability,Document AI,Open source API service to parse complex documents,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Raindrop,Winter 2024,0,True,Developer Tools,Evaluation / Observability,Autonomous Agent,Sentry for AI Agents,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Yondu,Winter 2024,0,True,Logistics / Supply Chain,Workflow Automation,Robotics / Embodied AI,Robots to Automate Fulfillment,LLM evals,eval|evaluation,observability + governance layer
+HeartByte,Winter 2024,0,True,Logistics / Supply Chain,Workflow Automation,Applied AI / General Application,GenAI Interactive story. Creator write fictions 10x faster.,,,
+DianaHR,Winter 2024,0,True,HR / Recruiting,System of Record / Full Stack Replacement,Autonomous Agent,An AI-Powered HR Person ,Onboarding automation,onboarding,broader HR ops
+Risotto,Winter 2024,0,True,Customer Support,Workflow Automation,Applied AI / General Application,Risotto auto-solves IT support requests using AI,Support copilot,support ticket|customer support,full customer support automation
+JustAI,Winter 2024,0,True,Sales / Marketing,Infrastructure / Tooling,Autonomous Agent,A modern workflow for lifecycle marketing,,,
+Circleback,Winter 2024,0,True,Sales / Marketing,Workflow Automation,Search / Retrieval / Knowledge,AI-powered meeting notes and automations,Knowledge chatbot,knowledge base|ask questions over,enterprise search / knowledge layer
+BetterBasket,Winter 2024,0,True,HR / Recruiting,Workflow Automation,Forecasting / Decision Support,The only all-in-one pricing system for grocers,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Model ML,Winter 2024,0,True,Financial Services / Fintech,Application,Applied AI / General Application,AI Workspace for Financial Services.,,,
+Artos,Winter 2024,0,True,Healthcare / Biotech,Application,Autonomous Agent,"Authoring documents for life sciences in minutes, not months.",Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Oma Care,Winter 2024,0,True,Healthcare / Biotech,Infrastructure / Tooling,Document AI,Get paid for taking care of your parents. ,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Cleva,Winter 2024,0,False,Financial Services / Fintech,Evaluation / Observability,Evaluation / Testing / Observability,USD banking platform for Africa,LLM evals,eval|evaluation,observability + governance layer
+Givefront,Winter 2024,0,False,Financial Services / Fintech,Infrastructure / Tooling,Other,Nonprofit Financial Management,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Focal,Winter 2024,0,True,AI Infrastructure,Infrastructure / Tooling,Other,AI video creation tool for TV shows and movies,,,
+Brainbase Labs,Winter 2024,0,True,Customer Support,Workflow Automation,Autonomous Agent,Applied AI research lab enabling the global AI workforce,Support copilot,support ticket|customer support,full customer support automation
+Sample,Winter 2024,0,False,Healthcare / Biotech,Application,Copilot,Flexible systems for clinical reasoning.,,,
+Lumetric,Winter 2024,0,True,Developer Tools,Application,Voice AI,The AI Analyst to Review Your Spreadsheets,Code review copilot,code review,broader dev workflow orchestration
+Alai,Winter 2024,0,True,Other,Application,Applied AI / General Application,Create high quality presentations quickly using AI,,,
+Thorntale,Winter 2024,0,True,Developer Tools,Infrastructure / Tooling,Copilot,"The world's best presentation editor, powered by AI.",Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Deep24,Winter 2024,0,True,Education,Evaluation / Observability,Forecasting / Decision Support,AI coach for your entire life,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Triply,Winter 2024,0,False,Financial Services / Fintech,Infrastructure / Tooling,Other,Operating system for travel businesses in Africa with embedded finance,,,
+Openmart,Winter 2024,0,True,Sales / Marketing,Workflow Automation,Autonomous Agent,Local business data intelligence platform,,,
+Zep AI,Winter 2024,0,True,Healthcare / Biotech,Infrastructure / Tooling,Search / Retrieval / Knowledge,Agent Context Is Hard. We Fixed It.,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Velorum Therapeutics,Winter 2024,0,False,Healthcare / Biotech,Application,Other,Breakthrough medicines unlocking the biology of heme,,,
+BiteSight,Winter 2024,0,True,HR / Recruiting,Application,Forecasting / Decision Support,The video-first food delivery app. Imagine TikTok meets DoorDash.,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Sonauto,Winter 2024,0,True,Consumer,Application,Applied AI / General Application,Create hit songs with AI,,,
+Shepherd,Winter 2024,0,True,Education,Application,Copilot,Every student's personalized learning assistant,,,
+Hatchet,Winter 2024,0,True,Other,Workflow Automation,Forecasting / Decision Support,Background task orchestration and visibility,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Stacksync,Winter 2024,0,False,Sales / Marketing,Application,Other,Real-time and two-way sync between CRMs and Databases,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Terrakotta,Winter 2024,0,True,Sales / Marketing,Application,Voice AI,AI platform for phone-first sellers,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Downlink,Winter 2024,0,True,Other,Infrastructure / Tooling,Other,Make your LLMs 3x faster.,,,
+Spark,Winter 2024,0,True,HR / Recruiting,Infrastructure / Tooling,Voice AI,AI-powered workflows for energy infrastructure,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+camelAI,Winter 2024,0,True,Logistics / Supply Chain,Infrastructure / Tooling,Applied AI / General Application,AI Business Intelligence agent. Get actionable insights in minutes.,Support copilot,support ticket|customer support,full customer support automation
+Rove,Winter 2024,0,True,Financial Services / Fintech,Application,Other,Travel the world for free.,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Retell AI,Winter 2024,0,True,Customer Support,Infrastructure / Tooling,Voice AI,Supercharge Your Contact Center Operations with AI Phone Agents,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Ocular AI,Winter 2024,0,True,Developer Tools,Data Layer,Applied AI / General Application,"AI-Native Data Engine for LLMs, Computer Vision, & Enterprise AI",Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Adapted,Winter 2024,0,True,Healthcare / Biotech,Application,Other,Helping athletes stay durable,,,
+Vista Power,Winter 2024,0,False,Manufacturing / Industrial,Application,Other,Batteries and solar for $0 upfront to help businesses save money,,,
+Deepnight,Winter 2024,0,True,Manufacturing / Industrial,Application,Applied AI / General Application,Building The Next Generation of Night Vision Devices,,,
+xPay,Winter 2024,0,False,Financial Services / Fintech,Application,Other,"International Billing Ops, Sales Tax and Payments for SaaS businesses",Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Fileforge,Winter 2024,0,False,Developer Tools,Workflow Automation,Document AI,API For PDF Document Workflows,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Aqua Voice,Winter 2024,0,True,Education,Infrastructure / Tooling,Evaluation / Testing / Observability,Talk into any text box - write 4x faster than typing.,,,
+Basepilot,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Robotics / Embodied AI,"AI coworkers to automate browser work, in minutes.",Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Fluently,Winter 2024,0,True,HR / Recruiting,Application,Forecasting / Decision Support,Your personal English tutor,Onboarding automation,onboarding,broader HR ops
+Miden,Winter 2024,0,False,Financial Services / Fintech,Infrastructure / Tooling,Other,Card issuer processor and banking stack for businesses in Sub-…,,,
+Veles,Winter 2024,0,True,Sales / Marketing,Evaluation / Observability,Evaluation / Testing / Observability,The Sales Calculator,Onboarding automation,onboarding,broader HR ops
+CommodityAI,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Document AI,AI that automates commodity operations,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Marblism,Winter 2024,0,True,Other,Data Layer,Autonomous Agent,AI Employees who love overtime,,,
+Datacurve,Winter 2024,0,True,Developer Tools,Data Layer,Forecasting / Decision Support,Frontier coding data for training and evaluating LLMs,LLM evals,eval|evaluation,observability + governance layer
+Lumona,Winter 2024,0,True,Sales / Marketing,Application,Applied AI / General Application,AI-enabled search engine featuring insights from social media.,,,
+Ryse,Winter 2024,0,True,Financial Services / Fintech,Infrastructure / Tooling,Other,The secondary market for real estate leases,,,
+Magic Hour,Winter 2024,0,True,Logistics / Supply Chain,Workflow Automation,Voice AI,Platform for AI video generation.,,,
+Penciled,Winter 2024,0,True,Healthcare / Biotech,Workflow Automation,Voice AI,AI front office assistant for physical therapy,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Arcane,Winter 2024,0,True,Other,Application,Applied AI / General Application,AI powered games,,,
+Polar,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Document AI,The smarter way to manage USD earnings globally,Support copilot,support ticket|customer support,full customer support automation
+OpenFoundry,Winter 2024,0,True,Sales / Marketing,Infrastructure / Tooling,Fine-tuning / Hosting / Model Ops,The fastest developer experience for building on open source AI.,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Powder,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,AI Agents for precise document analysis,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Eris Biotech,Winter 2024,0,False,Healthcare / Biotech,Application,Other,Our drugs engage the immune system to fight tumors,,,
+Senso,Winter 2024,0,True,Financial Services / Fintech,Infrastructure / Tooling,Autonomous Agent,Control what AI says about you,Knowledge chatbot,knowledge base|ask questions over,enterprise search / knowledge layer
+Silogy,Winter 2024,0,True,Developer Tools,Workflow Automation,Applied AI / General Application,An AI-powered test and debug platform for chip developers,,,
+OddsView,Winter 2024,0,False,Financial Services / Fintech,Application,Other,The Bloomberg Terminal of Sports Betting,,,
+Junction Bioscience,Winter 2024,0,True,Healthcare / Biotech,Application,Autonomous Agent,AI Hypothesis Engine for Molecular Discovery,,,
+Piramidal,Winter 2024,0,True,Healthcare / Biotech,Vertical Model / Domain Model,Copilot,Foundation Model for the Brain,Model infra,fine-tune|model hosting|inference platform,vertical model product
+Reform,Winter 2024,0,True,Logistics / Supply Chain,Workflow Automation,Robotics / Embodied AI,Workflow automation. Built for logistics.,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+CoCrafter,Winter 2024,0,False,Real Estate / Construction,Application,Other,B2B construction marketplace to match contractors and subcontractors.,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+TrueClaim,Winter 2024,0,True,Healthcare / Biotech,Application,Applied AI / General Application,"Transparent, AI-powered healthcare TPA.",Claims processing,claims,broader healthcare admin platform
+Healia,Winter 2024,0,True,Financial Services / Fintech,Application,Document AI,Modern health insurance for dual income families,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Haplotype Labs,Winter 2024,0,True,Healthcare / Biotech,Infrastructure / Tooling,Forecasting / Decision Support,Personalized prevention using genetics and AI,,,
+Granza Bio,Winter 2024,0,False,Healthcare / Biotech,Application,Other,Reprogramming Immunity for Target-Specific Medicines,,,
+VoxOps AI,Winter 2024,0,True,Real Estate / Construction,Workflow Automation,Voice AI,Voice AI for Automotive,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Integuru,Winter 2024,0,True,Other,Workflow Automation,Other,Integrate with any website via network requests,,,
+Forge,Winter 2024,0,True,Logistics / Supply Chain,Workflow Automation,Other,Getting companies refunds on tariffs & duties,Claims processing,claims,broader healthcare admin platform
+The New Money Company,Winter 2024,0,False,Financial Services / Fintech,Application,Other,Invoicing that pays you even if your buyer doesn’t,Onboarding automation,onboarding,broader HR ops
+Fume,Winter 2024,0,True,Developer Tools,Workflow Automation,Other,We are building the AI Software Developer,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+renderlet,Winter 2024,0,False,Other,Infrastructure / Tooling,Other,Build interactive applications that run anywhere,,,
+Dragoneye,Winter 2024,0,True,Other,Data Layer,Forecasting / Decision Support,Custom video detection models in less than 5 minutes,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Quivr,Winter 2024,0,True,Customer Support,Infrastructure / Tooling,Voice AI,AI-powered auto-resolutions and reply suggestions for customer…,Support copilot,support ticket|customer support,full customer support automation
+Tower,Winter 2024,0,True,Legal,Workflow Automation,Applied AI / General Application,Legal due diligence platform powered by AI,Due diligence automation,due diligence,broader M&A/legal ops
+Mathos,Winter 2024,0,True,Education,Workflow Automation,Applied AI / General Application,Ultimate AI Math Problem Solver to Revolutionize Personalized Learning,,,
+kater.ai,Winter 2024,0,True,Logistics / Supply Chain,Workflow Automation,Search / Retrieval / Knowledge,Deliver complete data analysis from a single question,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+CrowdVolt,Winter 2024,0,True,Other,Workflow Automation,Other,The integration layer for live events infrastructure ,Security tool,security|pentest|red team,broader cyber ops platform
+Blacksmith,Winter 2024,0,False,Sales / Marketing,Infrastructure / Tooling,Forecasting / Decision Support,The fastest way to run your GitHub Actions,,,
+Yarn,Winter 2024,0,True,Sales / Marketing,Workflow Automation,Voice AI,Make sales and marketing videos with AI.,,,
+InspectMind AI,Winter 2024,0,True,Real Estate / Construction,Workflow Automation,Document AI,AI agent for construction drawings review,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Reprompt,Winter 2024,0,True,Operations / Back Office,Evaluation / Observability,Applied AI / General Application,AI Agents for Location,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+GetCrux,Winter 2024,0,True,Sales / Marketing,Workflow Automation,Forecasting / Decision Support,AI Creative Strategist,,,
+NowHouse,Winter 2024,0,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,NowHouse helps stock brokerages settle trades instantly.,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Same,Winter 2024,0,True,Developer Tools,Infrastructure / Tooling,Forecasting / Decision Support,Build products without coding,,,
+RetailReady,Winter 2024,0,True,Logistics / Supply Chain,Workflow Automation,Applied AI / General Application,An AI-powered supply chain compliance engine,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Dropback,Winter 2024,0,True,HR / Recruiting,Application,Forecasting / Decision Support,The front office software suite for college sports,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Forge Rewards,Winter 2024,0,True,Financial Services / Fintech,Application,Applied AI / General Application,Starbucks app for restaurants,,,
+Marr Labs,Winter 2024,0,True,Financial Services / Fintech,Application,Voice AI,AI-voice agents that are indistinguishable from humans.,Voice agent,voice agent|ai phone|call center,full contact center replacement
+K-Scale Labs,Winter 2024,0,True,Manufacturing / Industrial,Evaluation / Observability,Robotics / Embodied AI,Open-source humanoid robots,,,
+ParcelBio,Winter 2024,0,False,Healthcare / Biotech,Application,Other,Next-generation mRNA medicines,,,
+Indemni,Winter 2024,0,False,Logistics / Supply Chain,Application,Other,Cargo Theft and Fraud Prevention Platform,,,
+Egress Health,Winter 2025,1,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,"Automated revenue cycle management, starting with dentists",Claims processing,claims,broader healthcare admin platform
+Overstand Labs,Winter 2025,1,True,Sales / Marketing,Data Layer,Other,The on-demand data team for medium-to-large enterprises,,,
+YouShift,Winter 2025,1,True,Healthcare / Biotech,Workflow Automation,Forecasting / Decision Support,The OS for hospital workforce management,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Uncommon Therapeutics,Winter 2025,1,True,Healthcare / Biotech,Application,Other,"A Disease Focused Biotech, Building Multiple Billion Dollar Drugs",,,
+Exin Therapeutics,Winter 2025,1,True,Healthcare / Biotech,Application,Multimodal,AI drug discovery platform for neurotherapeutics,,,
+Delineate,Winter 2025,1,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,Agents for Accelerated Clinical Trial Design,,,
+Onlook,Winter 2025,1,True,Developer Tools,Data Layer,Applied AI / General Application,Cursor for Designers,,,
+Invo,Winter 2025,1,True,Financial Services / Fintech,Application,Applied AI / General Application,AI-Powered Collections Platform for Food Distributors,,,
+Quantstruct,Winter 2025,1,True,Customer Support,Workflow Automation,Applied AI / General Application,AI documentation engineer – test & autoimprove stale product docs,Support copilot,support ticket|customer support,full customer support automation
+Edexia,Winter 2025,1,True,Education,Application,Copilot,AI Teacher Assistant for Grading Essays,,,
+Enhanced Radar,Winter 2025,1,True,Manufacturing / Industrial,Application,Applied AI / General Application,AI for air traffic control,,,
+Revise Robotics,Winter 2025,1,True,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,Automating refurbishment of $1T in consumer electronics,,,
+Trace,Winter 2025,1,True,HR / Recruiting,Workflow Automation,Voice AI,Voice AI Customer Support for Financial Services,Support copilot,support ticket|customer support,full customer support automation
+Bild AI,Winter 2025,1,True,Real Estate / Construction,Workflow Automation,Robotics / Embodied AI,AI that understands construction blueprints,,,
+Candor,Winter 2025,1,True,Government / Public Sector,Evaluation / Observability,Evaluation / Testing / Observability,We help companies win government funding with AI,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Vetnio,Winter 2025,1,True,Healthcare / Biotech,Workflow Automation,Copilot,AI Copilot that automates admin work for veterinary professionals,,,
+Leaping AI,Winter 2025,1,True,Customer Support,Workflow Automation,Voice AI,Voice AI agents to automate call centers (digital call center workers),Support copilot,support ticket|customer support,full customer support automation
+Flowtel,Winter 2025,1,True,Security,Infrastructure / Tooling,Voice AI,The AI Voice agents for hotels,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Tweeks.io,Winter 2025,1,True,HR / Recruiting,Evaluation / Observability,Evaluation / Testing / Observability,Lovable for Chrome Plugins,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Excellence Learning,Winter 2025,1,True,Education,Application,Other,AI tutor starting with maths and science,,,
+Praxim,Winter 2025,1,True,Developer Tools,Workflow Automation,Autonomous Agent,The agentic AI Word editor,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Hey Telo,Winter 2025,1,True,Customer Support,Infrastructure / Tooling,Voice AI,Voice AI for Home Services,Forecasting tool,forecast|scheduling,decision support platform
+SubImage,Winter 2025,1,False,Security,Infrastructure / Tooling,Evaluation / Testing / Observability,Software that maps your infrastructure. Open core alternative to Wiz,PR review assistant,pull request|pr review,broader dev workflow orchestration
+Steinmetz,Winter 2025,1,False,Manufacturing / Industrial,Infrastructure / Tooling,Other,Hardware for Electric Vehicles.,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Axiom,Winter 2025,1,True,Financial Services / Fintech,Application,Applied AI / General Application,"Trade memecoins, perpetuals, and earn yield.",,,
+Orchids,Winter 2025,1,True,Other,Application,Applied AI / General Application,The AI Full Stack Engineer,,,
+Splash Inc.,Winter 2025,1,True,Government / Public Sector,Infrastructure / Tooling,Robotics / Embodied AI,Autonomous patrol-boats for National Security ,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Stamp,Winter 2025,1,True,Developer Tools,Workflow Automation,Robotics / Embodied AI,The AI Native Email Client,,,
+Alice.tech,Winter 2025,1,True,Education,Infrastructure / Tooling,Applied AI / General Application,AI-driven exam prep,,,
+Dollyglot,Winter 2025,1,True,Sales / Marketing,Infrastructure / Tooling,Voice AI,Character.AI with real time video avatars,,,
+awen,Winter 2025,1,True,Other,Application,Applied AI / General Application,We are rebuilding photoshop with an AI-voice interface.,,,
+Karoo,Winter 2025,1,False,Financial Services / Fintech,Application,Other,Canadian neobank focused on lending,,,
+Dartboard Energy,Winter 2025,1,True,Legal,Evaluation / Observability,Forecasting / Decision Support,AI Analyst for Electricity Markets,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Astro,Winter 2025,1,True,Financial Services / Fintech,Infrastructure / Tooling,Voice AI,The world’s first AI energy developer,LLM evals,eval|evaluation,observability + governance layer
+Vocality Health,Winter 2025,1,True,Healthcare / Biotech,Workflow Automation,Applied AI / General Application,Voice AI for medical language translation,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Subtrace,Winter 2025,1,False,Developer Tools,Application,Other,Zero code network tracer,,,
+Scout,Winter 2025,1,True,Education,Workflow Automation,Forecasting / Decision Support,AI-powered student information system for K-12 schools,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Promptless,Winter 2025,1,True,Customer Support,Workflow Automation,Autonomous Agent,An AI teammate that automatically updates your customer-facing docs,Support copilot,support ticket|customer support,full customer support automation
+Closure,Winter 2025,1,True,HR / Recruiting,Application,Other,We help law enforcement solve crime,,,
+Conntour,Winter 2025,1,True,Government / Public Sector,Application,Other,AI to monitor thousands of security cameras.,Security tool,security|pentest|red team,broader cyber ops platform
+superglue,Winter 2025,1,True,HR / Recruiting,Infrastructure / Tooling,Forecasting / Decision Support,AI that fixes enterprise glue,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Truffle AI,Winter 2025,1,True,Developer Tools,Infrastructure / Tooling,Autonomous Agent,AWS for AI Agents,Support copilot,support ticket|customer support,full customer support automation
+Ovlo,Winter 2025,1,True,Logistics / Supply Chain,Workflow Automation,Forecasting / Decision Support,AI agents for supply chain workflow automation,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Contrario,Winter 2025,1,True,HR / Recruiting,Services-with-Software,Applied AI / General Application,Fill critical roles faster with AI-empowered recruiters,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Sublingual,Winter 2025,1,True,Sales / Marketing,Evaluation / Observability,Evaluation / Testing / Observability,Daily productivity tracker,Onboarding automation,onboarding,broader HR ops
+Rocketable,Winter 2025,1,True,Financial Services / Fintech,Workflow Automation,Robotics / Embodied AI,The AI Maximalist Software Holding Company,Support copilot,support ticket|customer support,full customer support automation
+Toothy AI,Winter 2025,1,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,AI for insurance verification & billing at dental clinics,Claims processing,claims,broader healthcare admin platform
+Verbiflow,Winter 2025,1,True,Sales / Marketing,Workflow Automation,Voice AI,People search that works,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+A1Base,Winter 2025,1,True,HR / Recruiting,Application,Autonomous Agent,Twilio for AI Agents,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Altrina,Winter 2025,1,True,Financial Services / Fintech,Workflow Automation,Copilot,The SOP Automation Platform,,,
+a0.dev,Winter 2025,1,True,Financial Services / Fintech,Application,Applied AI / General Application,We make mobile apps using AI.,,,
+Maritime Fusion,Winter 2025,1,False,Sales / Marketing,Workflow Automation,Other,Fusion reactors for ships,,,
+Trava,Winter 2025,1,True,Logistics / Supply Chain,Workflow Automation,Copilot,AI agents for global trade compliance,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Tejas AI,Winter 2025,1,True,Financial Services / Fintech,Evaluation / Observability,Forecasting / Decision Support,Risk Decisioning Platform for Banks,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Caseflood.ai,Winter 2025,1,True,Legal,Evaluation / Observability,Autonomous Agent,the AI inbound sales team for law firms,,,
+Weave,Winter 2025,1,True,Developer Tools,Application,Applied AI / General Application,AI to understand engineering work,Code review copilot,code review,broader dev workflow orchestration
+Maive,Winter 2025,1,True,Manufacturing / Industrial,Workflow Automation,Applied AI / General Application,AI for Home Services,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+SalesPatriot,Winter 2025,1,True,Manufacturing / Industrial,Workflow Automation,Autonomous Agent,We help defense firms win more contracts with the Pentagon,,,
+Paragon,Winter 2025,1,True,Sales / Marketing,Workflow Automation,Document AI,The AI Growth Engine for Industrials,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+careCycle,Winter 2025,1,True,Healthcare / Biotech,Infrastructure / Tooling,Voice AI,Voice AI teams for medicare agencies.,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Inversion Semiconductor,Winter 2025,1,False,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,"Manufacturing the most powerful chips, 15x faster",,,
+Adam,Winter 2025,1,True,Logistics / Supply Chain,Workflow Automation,Robotics / Embodied AI,AI Powered CAD,,,
+Rally,Winter 2025,1,True,Financial Services / Fintech,Workflow Automation,Other,Financial OS for Modern Fleets,AI bookkeeping,accounting firm|bookkeeping,AI-native accounting firm
+Tergle,Winter 2025,1,True,Education,Workflow Automation,Applied AI / General Application,AI Agents for Audit,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Trim,Winter 2025,1,True,Healthcare / Biotech,Vertical Model / Domain Model,Robotics / Embodied AI,A foundation model for physics.,,,
+Amby Health,Winter 2025,1,True,Healthcare / Biotech,Workflow Automation,Applied AI / General Application,AI Copilot for Ambulance Agencies (EMS),Claims processing,claims,broader healthcare admin platform
+Cardamon,Winter 2025,1,True,Financial Services / Fintech,Data Layer,Copilot,AI compliance co-pilot for regulated financial businesses,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Bezel,Winter 2025,1,True,Sales / Marketing,Workflow Automation,Applied AI / General Application,Digital AI humans that model clothes for e-commerce brands.,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+ZeroEntropy,Winter 2025,1,True,Healthcare / Biotech,Infrastructure / Tooling,Search / Retrieval / Knowledge,High accuracy search API over unstructured data.,Knowledge chatbot,knowledge base|ask questions over,enterprise search / knowledge layer
+Oki,Winter 2025,1,True,Sales / Marketing,Application,Other,Personalized Updates on Company Progress,,,
+Cifrato,Winter 2025,1,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,AI Accountant for Accounting Firms,AI accountant,ai accountant,AI-native accounting firm
+Mosaic,Winter 2025,1,True,Other,Application,Multimodal,Agentic video editing,,,
+Swerve,Winter 2025,1,True,Other,Application,Applied AI / General Application,Chat with AI Characters,,,
+Osmosis,Winter 2025,1,True,AI Infrastructure,Infrastructure / Tooling,Forecasting / Decision Support,Reinforcement Learning for AI Agents,Model infra,fine-tune|model hosting|inference platform,vertical model product
+Operand,Winter 2025,1,True,Manufacturing / Industrial,Application,Forecasting / Decision Support,AI to run Business Strategy,Forecasting tool,forecast|scheduling,decision support platform
+HealthKey,Winter 2025,1,True,Healthcare / Biotech,Application,Document AI,AI-powered Patient Identification for Clinical Trials,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+GradeWiz,Winter 2025,1,True,Education,Application,Copilot,AI Grading for Teachers,,,
+Mecha Health,Winter 2025,1,True,Healthcare / Biotech,Workflow Automation,Other,Foundation models to automate x-ray analysis for radiologists,LLM evals,eval|evaluation,observability + governance layer
+Cuckoo Labs,Winter 2025,1,True,Healthcare / Biotech,Data Layer,Other,Real-time AI translator for global sales and marketing,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+finbar,Winter 2025,1,True,Financial Services / Fintech,Workflow Automation,Document AI,The AI investment analyst,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+hud,Winter 2025,1,True,Other,Evaluation / Observability,Autonomous Agent,Platform for building RL environments and evals ,LLM evals,eval|evaluation,observability + governance layer
+Olive,Winter 2025,1,True,HR / Recruiting,Application,Other,The context layer for your team,Onboarding automation,onboarding,broader HR ops
+PAX Markets,Winter 2025,1,False,Financial Services / Fintech,Workflow Automation,Other,"More 𝛼, less latency: exchange and HFT on one chip.",,,
+Pave Robotics,Winter 2025,1,False,Manufacturing / Industrial,Application,Robotics / Embodied AI,Robots that repair roads,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Gale,Winter 2025,1,True,Legal,Workflow Automation,Applied AI / General Application,Fast and Data-Driven Immigration Platform,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Asteroid,Winter 2025,1,True,Healthcare / Biotech,Evaluation / Observability,Human-in-the-Loop Workflow,AI Browser Agents for the Back-Office,Agent builder,deploy agents|agent platform|build agents,horizontal agent infrastructure
+Macadamia,Winter 2025,1,True,Real Estate / Construction,Workflow Automation,Autonomous Agent,AI Agents for Complex Engineering Projects,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Lucid,Winter 2025,1,True,Sales / Marketing,Infrastructure / Tooling,Robotics / Embodied AI,interactive video models,Model infra,fine-tune|model hosting|inference platform,vertical model product
+Pickle,Winter 2025,1,True,Healthcare / Biotech,Application,Applied AI / General Application,Where your life context becomes understanding.,,,
+Bindwell,Winter 2025,1,True,Healthcare / Biotech,Evaluation / Observability,Evaluation / Testing / Observability,Discovering new pesticides with AI,,,
+Stillwind,Winter 2025,1,True,Financial Services / Fintech,Evaluation / Observability,Evaluation / Testing / Observability,Autonomous Electrical Engineering,,,
+Harbera,Winter 2025,1,True,Healthcare / Biotech,Application,Forecasting / Decision Support,AI Healthcare Provider Credentialing Software,Claims processing,claims,broader healthcare admin platform
+Cenote,Winter 2025,1,True,Healthcare / Biotech,Evaluation / Observability,Robotics / Embodied AI,AI agents that convert and retain patients for digital clinics,LLM evals,eval|evaluation,observability + governance layer
+Lopus AI,Winter 2025,1,True,Sales / Marketing,Application,Autonomous Agent,Data Unification for GTM Analytics ,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+AthenaHQ,Winter 2025,1,True,Other,Application,Forecasting / Decision Support,Get Your Brand Discovered on AI Search.,,,
+Strike,Winter 2025,1,True,Financial Services / Fintech,Infrastructure / Tooling,Evaluation / Testing / Observability,Regulated futures exchange,,,
+G LNK,Winter 2025,1,True,Healthcare / Biotech,Workflow Automation,Evaluation / Testing / Observability,Simplifying Collaboration for Healthcare Organizations & Professionals,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Mundo AI,Winter 2025,1,True,Financial Services / Fintech,Data Layer,Other,High Quality Multilingual Training Data for AI Models,Training data,data labeling|annotation|synthetic data,vertical model ops
+Lucidic AI,Winter 2025,1,True,Developer Tools,Workflow Automation,Autonomous Agent,AI Agent Training via Simulations,,,
+Haleum,Winter 2025,1,True,Healthcare / Biotech,Workflow Automation,Voice AI,Human Risk Intelligence for the AI-era,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Trata,Winter 2025,1,True,Financial Services / Fintech,Application,Autonomous Agent,AI-powered research desk for hedge funds,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Solidroad,Winter 2025,1,True,Customer Support,Evaluation / Observability,Autonomous Agent,"AI agents for CX teams, starting with training and QA.",Onboarding automation,onboarding,broader HR ops
+General Trajectory,Winter 2025,1,True,Manufacturing / Industrial,Application,Robotics / Embodied AI,AI for the physical world,,,
+ReJot,Winter 2025,1,True,Financial Services / Fintech,Data Layer,Autonomous Agent,We turn complex API integrations into drop‑in full‑stack libraries ,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Agentin AI,Winter 2025,1,True,Sales / Marketing,Workflow Automation,Autonomous Agent,AI Agents that automate enterprise software processes,Agent builder,deploy agents|agent platform|build agents,horizontal agent infrastructure
+Bystreet,Winter 2025,1,True,Healthcare / Biotech,Application,Autonomous Agent,Find your next hospitality deal.,,,
+Waypoint Transit,Winter 2025,1,True,Government / Public Sector,Infrastructure / Tooling,Robotics / Embodied AI,We automate urban planning so cities can build cheaper and faster.,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Riviera,Winter 2025,1,True,Real Estate / Construction,Infrastructure / Tooling,Voice AI,AI Employees for Hotels,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Confident AI,Winter 2025,1,True,Developer Tools,Evaluation / Observability,Evaluation / Testing / Observability,The Leading LLM Eval and Observability Platform for AI Quality,Support copilot,support ticket|customer support,full customer support automation
+Exla,Winter 2025,1,True,Manufacturing / Industrial,Infrastructure / Tooling,Robotics / Embodied AI,An SDK to run transformer models anywhere,,,
+Karsa,Winter 2025,1,False,Financial Services / Fintech,Application,Other,Stablecoin neobank for emerging markets,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Nitrode,Winter 2025,1,True,Developer Tools,Workflow Automation,Other,AI game development engine & platform,,,
+Calltree,Winter 2025,1,True,Customer Support,Workflow Automation,Voice AI,Enterprise-grade AI support reps for call centers,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Harper,Winter 2025,1,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,AI-native commercial insurance brokerage,,,
+Tire Swing,Winter 2025,1,True,HR / Recruiting,Evaluation / Observability,Evaluation / Testing / Observability,AI Powered Affordable Housing Eligibility,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Outlit,Winter 2025,1,True,Sales / Marketing,Workflow Automation,Search / Retrieval / Knowledge,Account-level Customer Journey,Knowledge chatbot,knowledge base|ask questions over,enterprise search / knowledge layer
+Mesh,Winter 2025,1,True,Financial Services / Fintech,Application,Applied AI / General Application,"Know where your money is going, regardless of when invoices arrive",AI bookkeeping,accounting firm|bookkeeping,AI-native accounting firm
+Orbital Operations,Winter 2025,1,False,Government / Public Sector,Infrastructure / Tooling,Other,High Thrust Space Vehicles for Satellite Defense,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Sennu AI,Winter 2025,1,True,Developer Tools,Data Layer,Applied AI / General Application,AI Code Review for Salesforce Development,Code review copilot,code review,broader dev workflow orchestration
+Infinite,Winter 2025,1,False,Financial Services / Fintech,Workflow Automation,Other,Global B2B Stablecoin Processor,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Peppr AI,Winter 2025,1,True,Sales / Marketing,Workflow Automation,Applied AI / General Application,Self-improving knowledge base synthesizing scattered company data,Knowledge chatbot,knowledge base|ask questions over,enterprise search / knowledge layer
+OpenIntake,Winter 2025,1,True,Legal,Workflow Automation,Applied AI / General Application,The AI Front Door For Law Firms,Security tool,security|pentest|red team,broader cyber ops platform
+Artificial Societies,Winter 2025,1,True,Healthcare / Biotech,Evaluation / Observability,Document AI,We use AI to simulate entire human societies,LLM evals,eval|evaluation,observability + governance layer
+Miyagi Labs,Winter 2025,1,True,Education,Services-with-Software,Voice AI,AI tutors for exam prep,,,
+FuseAI,Winter 2025,1,True,Sales / Marketing,Workflow Automation,Autonomous Agent,The only outbound sales software you will ever need. ,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Misprint,Winter 2025,1,True,Financial Services / Fintech,Infrastructure / Tooling,Forecasting / Decision Support,Misprint is building Robinhood for Pokemon cards,,,
+AfterQuery,Winter 2025,1,True,Healthcare / Biotech,Infrastructure / Tooling,Document AI,Research lab investigating the boundaries of AI capabilities.,,,
+Mastra,Winter 2025,1,True,Healthcare / Biotech,Evaluation / Observability,Autonomous Agent,"The Javascript framework for building AI agents, from the Gatsby devs",Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Forge Automation,Winter 2025,1,True,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,Software Enabled CNC Parts Supplier,,,
+Archon,Winter 2025,1,True,HR / Recruiting,Services-with-Software,Autonomous Agent,We help software companies sell to government.,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Retrofit,Winter 2025,1,True,Consumer,Application,Forecasting / Decision Support,A vintage marketplace curated by AI,,,
+Pinch,Winter 2025,1,True,Developer Tools,Application,Voice AI,Real-time AI Voice Translation for Developers,,,
+Optifye.ai,Winter 2025,1,True,Manufacturing / Industrial,Application,Other,AI performance monitoring for factory workers,,,
+Reditus Space,Winter 2025,1,False,Manufacturing / Industrial,Infrastructure / Tooling,Other,Reusable Satellites for zero-g manufacturing,,,
+Permitify,Winter 2025,1,True,Real Estate / Construction,Application,Copilot,AI co-pilot for building plan review and building code compliance,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Wildcard,Winter 2025,1,True,Sales / Marketing,Infrastructure / Tooling,Autonomous Agent,Sell Products in ChatGPT Shopping,,,
+Corsair,Winter 2025,1,False,Developer Tools,Workflow Automation,Other,The TypeScript Integration Framework,,,
+Proception Inc,Winter 2025,1,True,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,Making humanoids dexterous enough to thread a needle,,,
+Woz,Winter 2025,1,True,Consumer,Evaluation / Observability,Autonomous Agent,AI platform enabling anyone to build and scale software businesses,,,
+Spott,Winter 2025,1,True,HR / Recruiting,Workflow Automation,Autonomous Agent,AI-native ATS/CRM for recruiting firms,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Rebolt,Winter 2025,1,True,Sales / Marketing,Workflow Automation,Copilot,Build apps and agents by speaking with AI,,,
+Roark,Winter 2025,1,True,Healthcare / Biotech,Evaluation / Observability,Voice AI,"Test, monitor, and improve your voice agents",Support copilot,support ticket|customer support,full customer support automation
+Dalus,Winter 2025,1,True,Government / Public Sector,Workflow Automation,Applied AI / General Application,AI-Powered Hardware System Design Software,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+TensorPool,Winter 2025,1,True,Developer Tools,Infrastructure / Tooling,Other,Vercel For GPUs,,,
+Bluebook,Winter 2025,1,True,Financial Services / Fintech,Application,Autonomous Agent,AI for accounting,AI bookkeeping,accounting firm|bookkeeping,AI-native accounting firm
+Butter,Winter 2025,1,True,Manufacturing / Industrial,Infrastructure / Tooling,Applied AI / General Application,Muscle Memory Cache for Agents,Claims processing,claims,broader healthcare admin platform
+Paratus Health,Winter 2025,1,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,Medical Voice Agents for Patient Management,Voice agent,voice agent|ai phone|call center,full contact center replacement
+CopyCat,Winter 2025,1,True,Healthcare / Biotech,Workflow Automation,Voice AI,AI Biopsy Callback Platform for Dermatologists,Onboarding automation,onboarding,broader HR ops
+Ergo,Winter 2025,1,True,Sales / Marketing,Infrastructure / Tooling,Autonomous Agent,AI Agents for Revenue Teams,Security tool,security|pentest|red team,broader cyber ops platform
+TamLabs,Winter 2025,1,True,Other,Workflow Automation,Copilot,Cursor for Microsoft Word,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Browser Use,Winter 2025,1,True,Other,Workflow Automation,Other,Leading open-source web agent project with 50k stars in 3 months,,,
+Cedar,Winter 2025,1,True,Customer Support,Application,Evaluation / Testing / Observability,The open source copilot for any app,Support copilot,support ticket|customer support,full customer support automation
+Lightbox,Winter 2025,1,True,Sales / Marketing,Workflow Automation,Applied AI / General Application,Cursor for Content Creation,,,
+Mercura,Winter 2025,1,True,Sales / Marketing,Workflow Automation,Autonomous Agent,AI Quote and Order Automation for Distributors & Manufacturers,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Instinct,Winter 2025,1,False,Manufacturing / Industrial,Application,Other,Building lunar landers,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+SAMMY Labs,Winter 2025,1,True,Financial Services / Fintech,Workflow Automation,Other,"SAMMY Labs, the knowledge layer for your people and AI",Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Candid,Winter 2025,1,True,HR / Recruiting,Workflow Automation,Autonomous Agent,The hiring platform for exceptional talent,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+TrainLoop,Winter 2025,1,True,Healthcare / Biotech,Infrastructure / Tooling,Search / Retrieval / Knowledge,Reasoning Fine-Tuning,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+ThirdLayer,Winter 2025,1,True,HR / Recruiting,Workflow Automation,Applied AI / General Application,"Building Dex, the AI Browser Copilot",Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Axal,Winter 2025,1,True,Developer Tools,Workflow Automation,Other,Automate Data Entry From Inbox to ERP,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Artifact,Winter 2025,1,True,Operations / Back Office,Infrastructure / Tooling,Robotics / Embodied AI,"An Collaborative, AI-native IDE for Hardware Engineers",,,
+assistant-ui,Winter 2025,1,True,AI Infrastructure,Infrastructure / Tooling,Autonomous Agent,Open Source React.js Library for AI Chat,,,
+Fira,Winter 2025,1,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,Financial research platform for investment firms,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Vantel,Winter 2025,1,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,AI Platform for Commercial Insurance Brokerages,Claims processing,claims,broader healthcare admin platform
+BlindPay,Winter 2025,1,False,Financial Services / Fintech,Infrastructure / Tooling,Forecasting / Decision Support,Stablecoin API for global payments,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Mentra,Winter 2025,1,True,Other,Application,Other,Building the open source smart glasses operating system.,,,
+Red Barn Robotics,Winter 2025,1,False,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,A Roomba for weeds on a farm. ,,,
+Leeroo,Spring 2025,2,True,Education,Workflow Automation,Autonomous Agent,Organizational Superintelligence,Knowledge chatbot,knowledge base|ask questions over,enterprise search / knowledge layer
+Atum Works,Spring 2025,2,False,Manufacturing / Industrial,Data Layer,Robotics / Embodied AI,Gigascale Nanomanufacturing,,,
+Willow,Spring 2025,2,True,Healthcare / Biotech,Workflow Automation,Applied AI / General Application,The voice interface replacing your keyboard,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Aviro,Spring 2025,2,True,Education,Evaluation / Observability,Search / Retrieval / Knowledge,.,LLM evals,eval|evaluation,observability + governance layer
+Partcl,Spring 2025,2,True,Other,Infrastructure / Tooling,Forecasting / Decision Support,Design a chip in minutes,,,
+Opine,Spring 2025,2,True,Other,Application,Other,Opinionated AI,,,
+Atlog,Spring 2025,2,True,Financial Services / Fintech,Workflow Automation,Voice AI,Voice AI That Won't Get You Sued,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Blaxel,Spring 2025,2,True,Sales / Marketing,Infrastructure / Tooling,Autonomous Agent,The perpetual sandbox platform,,,
+QFEX,Spring 2025,2,False,Financial Services / Fintech,Services-with-Software,Other,24/7 Global Stock Exchange,Onboarding automation,onboarding,broader HR ops
+Chestnut,Spring 2025,2,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,The first AI mortgage lender,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Frekil,Spring 2025,2,True,Healthcare / Biotech,Data Layer,Robotics / Embodied AI,Intelligence Layer for Real World Clinical Data,Claims processing,claims,broader healthcare admin platform
+Plexe,Spring 2025,2,True,Other,Evaluation / Observability,Forecasting / Decision Support,Open-source agents to build predictive ML models from a prompt,LLM evals,eval|evaluation,observability + governance layer
+Kashikoi,Spring 2025,2,True,Security,Evaluation / Observability,Evaluation / Testing / Observability,Simulation Engine for Benchmarking AI Products,LLM evals,eval|evaluation,observability + governance layer
+Aravolta,Spring 2025,2,False,Other,Infrastructure / Tooling,Forecasting / Decision Support,"Software to monitor, control, and optimize data centers.",,,
+Vybe,Spring 2025,2,True,Sales / Marketing,Data Layer,Applied AI / General Application,Secure internal apps. Built by AI in seconds. Powered by your data.,Onboarding automation,onboarding,broader HR ops
+nao Labs,Spring 2025,2,True,Developer Tools,Data Layer,Copilot,Open Source Analytics Agent,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+BitBoard,Spring 2025,2,True,Other,Application,Applied AI / General Application,The best way to use AI for spreadsheets.,,,
+Golf,Spring 2025,2,True,Other,Infrastructure / Tooling,Autonomous Agent,Agentic AI Security and Governance,Security tool,security|pentest|red team,broader cyber ops platform
+Notus Autonomous Systems,Spring 2025,2,True,Manufacturing / Industrial,Application,Robotics / Embodied AI,Swarm robotics and full AI-command hierarchy integration,,,
+cubic,Spring 2025,2,True,Developer Tools,Workflow Automation,Forecasting / Decision Support,AI-powered code review platform,Code review copilot,code review,broader dev workflow orchestration
+Bloom,Spring 2025,2,False,Other,Application,Other,Build and share mobile apps in seconds,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Avallon AI,Spring 2025,2,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,AI agents for insurance claims operations,Claims processing,claims,broader healthcare admin platform
+GroundControl,Spring 2025,2,True,Manufacturing / Industrial,Workflow Automation,Applied AI / General Application,Vertical AI for highly-regulated manufacturing,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Kanava AI,Spring 2025,2,True,Sales / Marketing,Workflow Automation,Autonomous Agent,Your First AI Sales Hire for Wholesale Distributors,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Minerva,Spring 2025,2,True,Financial Services / Fintech,Workflow Automation,Forecasting / Decision Support,AI native accounting firm,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Cua,Spring 2025,2,True,AI Infrastructure,Infrastructure / Tooling,Autonomous Agent,Docker for Computer-use Agents,LLM evals,eval|evaluation,observability + governance layer
+SynthioLabs,Spring 2025,2,True,Healthcare / Biotech,Application,Autonomous Agent,Agentic AI platform for Pharma GTM teams,,,
+Galen AI,Spring 2025,2,True,Healthcare / Biotech,Data Layer,Forecasting / Decision Support,"Personal AI healthcare agent, powered by clinical and wearable data.",,,
+neoncoral,Spring 2025,2,True,Other,Application,Other,🪸 AI consumer social ,,,
+Auctor,Spring 2025,2,True,Sales / Marketing,Workflow Automation,Autonomous Agent,The agentic operating system for modern system integrators.,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Ralo,Spring 2025,2,True,Financial Services / Fintech,Workflow Automation,Other,Find Your Best Mortgage Deal,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Acolite,Spring 2025,2,True,Financial Services / Fintech,Services-with-Software,Document AI,AI Teammates for Insurance Agencies,,,
+Capacitive,Spring 2025,2,True,Other,Workflow Automation,Autonomous Agent,The data gateway for agents.,Agent builder,deploy agents|agent platform|build agents,horizontal agent infrastructure
+Claim Health,Spring 2025,2,True,Healthcare / Biotech,Workflow Automation,Voice AI,AI Revenue Platform for Post-Acute Care,Claims processing,claims,broader healthcare admin platform
+Almond,Spring 2025,2,True,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,Robots designed for the era of AI,,,
+Chonkie,Spring 2025,2,True,HR / Recruiting,Services-with-Software,Applied AI / General Application,Open Source Data Ingestion For AI,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+HelixDB,Spring 2025,2,True,Consumer,Infrastructure / Tooling,Search / Retrieval / Knowledge,The fastest & most scalable graph-vector database on the market,LLM evals,eval|evaluation,observability + governance layer
+The Robot Learning Company,Spring 2025,2,True,Manufacturing / Industrial,Infrastructure / Tooling,Robotics / Embodied AI,The infrastructure that robot intelligence is built and deployed on.,,,
+Zeon Systems,Spring 2025,2,True,Healthcare / Biotech,Workflow Automation,Robotics / Embodied AI,AI-powered robotics for scientific lab automation.,Claims processing,claims,broader healthcare admin platform
+Dolphin,Spring 2025,2,True,Financial Services / Fintech,Application,Copilot,Dolphin is a startup in a box.,,,
+Kaelio,Spring 2025,2,True,Healthcare / Biotech,Application,Forecasting / Decision Support,"A modern, AI-native alternative to Metabase and Looker",Onboarding automation,onboarding,broader HR ops
+Beluga,Spring 2025,2,True,Financial Services / Fintech,Services-with-Software,Other,Influencer marketing that converts,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Clarm,Spring 2025,2,True,Healthcare / Biotech,Workflow Automation,Search / Retrieval / Knowledge,Automate PMF,Support copilot,support ticket|customer support,full customer support automation
+Sim,Spring 2025,2,True,AI Infrastructure,Infrastructure / Tooling,Forecasting / Decision Support,Open source platform to build AI agent workflows,,,
+stratify,Spring 2025,2,True,HR / Recruiting,Workflow Automation,Autonomous Agent,AI agents that help you understand your customers' needs,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+YouLearn,Spring 2025,2,True,Education,Application,Applied AI / General Application,AI tutor for each student. ,,,
+TypeOS,Spring 2025,2,True,Education,Application,Applied AI / General Application,AI writing you control with your taste.,,,
+Percival,Spring 2025,2,True,Other,Application,Copilot,Accelerating data analysis for research,,,
+Mbodi AI,Spring 2025,2,True,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,Make Industrial Robots Learn Like Humans,,,
+Kirana AI,Spring 2025,2,True,Customer Support,Workflow Automation,Forecasting / Decision Support,AI manager for physical stores,Claims processing,claims,broader healthcare admin platform
+Caucus,Spring 2025,2,True,Sales / Marketing,Application,Voice AI,AI CRM for Government,Onboarding automation,onboarding,broader HR ops
+PgDog,Spring 2025,2,False,Other,Infrastructure / Tooling,Other,Scaling engine for PostgreSQL,Security tool,security|pentest|red team,broader cyber ops platform
+Attune,Spring 2025,2,True,Developer Tools,Infrastructure / Tooling,Forecasting / Decision Support,"Faster builds, zero effort.",,,
+Kestral,Spring 2025,2,True,Sales / Marketing,Workflow Automation,Autonomous Agent,We automate your entire product development lifecycle.,Knowledge chatbot,knowledge base|ask questions over,enterprise search / knowledge layer
+Bluejay,Spring 2025,2,True,Developer Tools,Evaluation / Observability,Voice AI,The world's first quality assurance agency for voice & text AI.,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Better Auth,Spring 2025,2,False,Financial Services / Fintech,Infrastructure / Tooling,Forecasting / Decision Support,The authentication framework for TypeScript,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Parsewise,Spring 2025,2,True,Financial Services / Fintech,Workflow Automation,Document AI,Automated document package parsing for investment & underwriting teams,Due diligence automation,due diligence,broader M&A/legal ops
+Refresh,Spring 2025,2,True,Developer Tools,Data Layer,Other,Evals and environments for computer use and software engineering work,LLM evals,eval|evaluation,observability + governance layer
+The LLM Data Company,Spring 2025,2,True,Financial Services / Fintech,Evaluation / Observability,Evaluation / Testing / Observability,Post-training Data Research,LLM evals,eval|evaluation,observability + governance layer
+Tinfoil,Spring 2025,2,True,Security,Infrastructure / Tooling,Applied AI / General Application,"Tinfoil makes your AI workflows secure, verifiable, and private.",Claims processing,claims,broader healthcare admin platform
+Trapeze,Spring 2025,2,True,Healthcare / Biotech,Workflow Automation,Voice AI,AI-native Zocdoc,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Jeevy Fabrication,Spring 2025,2,True,Education,Services-with-Software,Forecasting / Decision Support,AI Driven EPC - Weld Fabrication Contractor,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Chiron,Spring 2025,2,True,Education,Application,Applied AI / General Application,Grammarly for Math ✏️,,,
+VoiceOS,Spring 2025,2,True,Other,Application,Voice AI,The Voice OS for Productivity,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Combinely,Spring 2025,2,True,Financial Services / Fintech,Workflow Automation,Other,AI coworker for tax teams,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Clado,Spring 2025,2,True,HR / Recruiting,Evaluation / Observability,Autonomous Agent,Deep Research for People,LLM evals,eval|evaluation,observability + governance layer
+Tegore,Spring 2025,2,True,Education,Application,Applied AI / General Application,Your new AI-powered math tutor.,,,
+Sixtyfour,Spring 2025,2,True,Sales / Marketing,Infrastructure / Tooling,Autonomous Agent,People Intelligence at Scale,,,
+Photonium,Spring 2025,2,True,Healthcare / Biotech,Workflow Automation,Forecasting / Decision Support,AI-Powered Optical Consulting & Software,,,
+Labric,Spring 2025,2,True,Other,Infrastructure / Tooling,Applied AI / General Application,The data layer for scientific research,,,
+Opusense AI,Spring 2025,2,True,Real Estate / Construction,Infrastructure / Tooling,Robotics / Embodied AI,AI for Field Inspection Reports,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Clidey,Spring 2025,2,True,Developer Tools,Workflow Automation,Search / Retrieval / Knowledge,Model your organization. Run it in real time.,Onboarding automation,onboarding,broader HR ops
+HABIT,Spring 2025,2,True,Logistics / Supply Chain,Data Layer,Robotics / Embodied AI,Conversational robots for physical businesses.,,,
+Kaizen,Spring 2025,2,True,Government / Public Sector,Workflow Automation,Autonomous Agent,Automate anything on the web.,Onboarding automation,onboarding,broader HR ops
+Ticket Wallet,Spring 2025,2,True,HR / Recruiting,Application,Robotics / Embodied AI,AI-optimized ticket resale,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+RunRL,Spring 2025,2,True,Other,Infrastructure / Tooling,Evaluation / Testing / Observability,Reinforcement learning as a service,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Morphik,Spring 2025,2,True,Healthcare / Biotech,Infrastructure / Tooling,Search / Retrieval / Knowledge,Open-source multimodal search for AI apps,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Nomi,Spring 2025,2,True,Sales / Marketing,Infrastructure / Tooling,Copilot,Realtime Sales Copilot,Security tool,security|pentest|red team,broader cyber ops platform
+Casco,Spring 2025,2,True,Security,Evaluation / Observability,Evaluation / Testing / Observability,"Autonomous security testing for web apps, APIs, cloud, and AI systems",Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Crimson,Spring 2025,2,True,Legal,Workflow Automation,Applied AI / General Application,The AI Associate for Litigation Lawyers,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Flott HQ,Spring 2025,2,True,Logistics / Supply Chain,Workflow Automation,Autonomous Agent,AI-native operating system for vehicle fleet management,Onboarding automation,onboarding,broader HR ops
+Lucis,Spring 2025,2,True,Healthcare / Biotech,Data Layer,Other,Function Health for Europe ,,,
+throxy,Spring 2025,2,True,Sales / Marketing,Services-with-Software,Autonomous Agent,Vertical AI agents that run the sales funnel on autopilot,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Cleon,Spring 2025,2,True,Financial Services / Fintech,Workflow Automation,Voice AI,AI Phone Agents,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Lyra,Spring 2025,2,True,Sales / Marketing,Workflow Automation,Applied AI / General Application,AI native meeting platform,Onboarding automation,onboarding,broader HR ops
+Theta,Spring 2025,2,True,Other,Infrastructure / Tooling,Autonomous Agent,Specialized AI for Every Job,,,
+Novoflow,Spring 2025,2,True,Healthcare / Biotech,Workflow Automation,Voice AI,AI employees that automate medical operations for clinics. ,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Prism,Spring 2025,2,True,Sales / Marketing,Services-with-Software,Applied AI / General Application,AI for the next generation of media,,,
+QualGent,Spring 2025,2,True,HR / Recruiting,Workflow Automation,Autonomous Agent,AI Mobile App Quality Assurance Tester,,,
+Human Behavior,Spring 2025,2,True,Other,Application,Search / Retrieval / Knowledge,Understand your users beyond the numbers,,,
+Alkali,Spring 2025,2,True,Developer Tools,Workflow Automation,Copilot,Your Copilot for Building Chemical Projects,,,
+Besimple AI,Spring 2025,2,True,Education,Data Layer,Voice AI,Voice data for AI,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Jazzberry,Spring 2025,2,True,Developer Tools,Workflow Automation,Autonomous Agent,Building reinforcement learning environments,PR review assistant,pull request|pr review,broader dev workflow orchestration
+PowerMatrix,Spring 2025,2,True,Manufacturing / Industrial,Infrastructure / Tooling,Robotics / Embodied AI,Efficient and compact power supply for AI hardware,,,
+Vesence,Spring 2025,2,True,Legal,Agent Platform,Autonomous Agent,Cursor for Lawyers. Agentic AI in MS Office.,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Third Chair,Spring 2025,2,True,Legal,Workflow Automation,Other,Automating complex legal workflows with human lawyers in the loop.,,,
+Klavis AI,Spring 2025,2,True,Developer Tools,Infrastructure / Tooling,Autonomous Agent,Open source MCP integration platform for reliably tool use at scale.,Security tool,security|pentest|red team,broader cyber ops platform
+ParaQuery,Spring 2025,2,False,Sales / Marketing,Infrastructure / Tooling,Forecasting / Decision Support,Managed GPU-accelerated Spark + SQL at 2x speed and half the cost,,,
+Sygaldry Technologies,Spring 2025,2,True,Manufacturing / Industrial,Infrastructure / Tooling,Fine-tuning / Hosting / Model Ops,quantum-accelerated AI servers,Model infra,fine-tune|model hosting|inference platform,vertical model product
+Boost Robotics,Spring 2025,2,True,Financial Services / Fintech,Infrastructure / Tooling,Robotics / Embodied AI,Robots for the inspection and maintenance of data centers,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Vassar Robotics,Spring 2025,2,True,Other,Infrastructure / Tooling,Robotics / Embodied AI,Open-source semi-humanoid dev kit → home data → autonomy → 20h/wk,Model infra,fine-tune|model hosting|inference platform,vertical model product
+MorphoAI,Spring 2025,2,True,Manufacturing / Industrial,Application,Robotics / Embodied AI,Software tool for designing robots and machines ,Model infra,fine-tune|model hosting|inference platform,vertical model product
+Eloquent AI,Spring 2025,2,True,Financial Services / Fintech,Evaluation / Observability,Evaluation / Testing / Observability,The AI Operator for Financial Services,Support copilot,support ticket|customer support,full customer support automation
+Scalar Field,Spring 2025,2,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,Reinventing the trading terminal — one intelligent agent at a time.,,,
+Saffron Health,Spring 2025,2,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,AI-powered care coordination for primary care,Prior auth automation,prior authorization|prior auth,broader payer/provider ops
+Bramante Biologics,Spring 2025,2,True,Healthcare / Biotech,Infrastructure / Tooling,Other,American drug manufacturing,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+ValueMate,Spring 2025,2,True,Sales / Marketing,Workflow Automation,Applied AI / General Application,Valuemate automates real estate appraisals with AI ,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Zero,Spring 2025,2,True,Sales / Marketing,Workflow Automation,Copilot,AI powered email client that manages your email so you don't have to.,,,
+Hemut,Spring 2025,2,True,Logistics / Supply Chain,Workflow Automation,Applied AI / General Application,AI-powered operating system for trucking companies.,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Janus,Spring 2025,2,True,Developer Tools,Evaluation / Observability,Evaluation / Testing / Observability,Evaluate AI Agents with Simulation Environments,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Relixir,Spring 2025,2,True,Developer Tools,Infrastructure / Tooling,Autonomous Agent,GEO-Native CMS,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Mesmer,Spring 2025,2,True,Financial Services / Fintech,Application,Other,Cursor for CTOs,Onboarding automation,onboarding,broader HR ops
+Lapel,Spring 2025,2,False,Healthcare / Biotech,Application,Other,Scale personalized service to every customer.,,,
+chrt,Spring 2025,2,True,Logistics / Supply Chain,Workflow Automation,Applied AI / General Application,chrt is a logistics platform for time-critical shipping,Voice agent,voice agent|ai phone|call center,full contact center replacement
+MindFort,Spring 2025,2,True,Security,Evaluation / Observability,Autonomous Agent,Autonomous Security Agents,Code review copilot,code review,broader dev workflow orchestration
+Probo,Spring 2025,2,False,Healthcare / Biotech,Application,Other,We help you get compliant while you focus on your business.,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Adentris,Spring 2025,2,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,Real-time AI Compliance for Medical Documentation,Claims processing,claims,broader healthcare admin platform
+Rimba,Spring 2025,2,True,Financial Services / Fintech,Workflow Automation,Document AI,AI to replace manual work in environmental compliance reporting,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Moby Analytics,Spring 2025,2,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,AI financial auditors,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Nimbic AI,Spring 2025,2,True,Other,Workflow Automation,Other,Automatically write and update internal docs with every code commit.,,,
+Delty,Spring 2025,2,True,Healthcare / Biotech,Data Layer,Autonomous Agent,Transforming healthcare operations with AI agents,,,
+Cotool,Spring 2025,2,True,Security,Workflow Automation,Autonomous Agent,AI Agents for Security Operations Teams,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Propolis,Spring 2025,2,True,Sales / Marketing,Infrastructure / Tooling,Autonomous Agent,Hands off QA via intelligent browser agents. ,,,
+Den,Spring 2025,2,True,HR / Recruiting,Application,Autonomous Agent,Cursor for knowledge workers,,,
+mlop,Spring 2025,2,True,Other,Application,Other,Experiment tracking for training ML models,,,
+Lumari,Spring 2025,2,True,Logistics / Supply Chain,Workflow Automation,Autonomous Agent,AI Digital Workers for Supply Chain,Onboarding automation,onboarding,broader HR ops
+Code Four,Spring 2025,2,True,Government / Public Sector,Workflow Automation,Other,Modernizing the police workflow.,,,
+LineWise,Spring 2025,2,True,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,AI platform to train frontline workers to operate and fix issues,,,
+Cactus,Spring 2025,2,True,Sales / Marketing,Workflow Automation,Applied AI / General Application,24/7 AI Call Center for Home Services,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Wavedash,Spring 2025,2,True,Sales / Marketing,Infrastructure / Tooling,Other,Play the latest games in your browser with no downloads,,,
+StarSling,Spring 2025,2,True,Developer Tools,Workflow Automation,Autonomous Agent,Cursor for DevOps,PR review assistant,pull request|pr review,broader dev workflow orchestration
+Text.ai,Spring 2025,2,True,Sales / Marketing,Workflow Automation,Applied AI / General Application,Alfi - your group chat with social skills to bring friends closer,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Theorem,Spring 2025,2,True,Developer Tools,Infrastructure / Tooling,Forecasting / Decision Support,Program verification so even your systems engineers can vibecode,Code review copilot,code review,broader dev workflow orchestration
+Airweave,Spring 2025,2,True,Developer Tools,Data Layer,Search / Retrieval / Knowledge,Context retrieval for AI agents across apps and databases,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+sieve,Spring 2025,2,True,Financial Services / Fintech,Data Layer,Autonomous Agent,AI + human review to solve data cleaning - accessible via API or Excel,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Blueshoe,Spring 2025,2,True,Legal,Data Layer,Applied AI / General Application,The AI platform for legal reasoning,,,
+Bond,Spring 2025,2,True,Sales / Marketing,Workflow Automation,Search / Retrieval / Knowledge,Your AI Chief of Staff,,,
+Cascade Space,Spring 2025,2,False,Manufacturing / Industrial,Evaluation / Observability,Other,Deep space communications as a service,LLM evals,eval|evaluation,observability + governance layer
+Aegis,Spring 2025,2,True,Healthcare / Biotech,Workflow Automation,Applied AI / General Application,AI Agents to win denied health insurance claims.,Claims processing,claims,broader healthcare admin platform
+BitPatrol,Spring 2025,2,True,Healthcare / Biotech,Workflow Automation,Applied AI / General Application,AI-powered code security,Security tool,security|pentest|red team,broader cyber ops platform
+Godela,Spring 2025,2,True,Financial Services / Fintech,Application,Applied AI / General Application,AI Physics Engine to replace simulations and prototypes,,,
+Foundation Industries,Spring 2025,2,False,Manufacturing / Industrial,Application,Other,We supply hard tech companies with critical components.,,,
+Sureform,Spring 2025,2,True,Healthcare / Biotech,Data Layer,Robotics / Embodied AI,High-quality human data for robotics and embodied AI,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Docket,Spring 2025,2,True,Other,Data Layer,Autonomous Agent,AI agents for web testing,,,
+Cohesive,Spring 2025,2,True,Sales / Marketing,Workflow Automation,Applied AI / General Application,The agentic CRM for blue-collar services,,,
+Stormy AI,Summer 2025,3,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,Al platform that makes social marketing as easy as running a Google…,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Autumn,Summer 2025,3,True,Developer Tools,Application,Other,Billing infrastructure for AI,,,
+Fluidize,Summer 2025,3,True,Other,Infrastructure / Tooling,Applied AI / General Application,Helping scientists and engineers run experiments with AI. ,,,
+Ambral,Summer 2025,3,True,HR / Recruiting,Data Layer,Applied AI / General Application,AI Account Managers,Onboarding automation,onboarding,broader HR ops
+Wayline,Summer 2025,3,True,Real Estate / Construction,Workflow Automation,Voice AI,AI voice for property managers,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Serafis,Summer 2025,3,True,Financial Services / Fintech,Application,Search / Retrieval / Knowledge,The AI knowledge graph for institutional investors,,,
+Nixo,Summer 2025,3,True,Developer Tools,Infrastructure / Tooling,Other,The first ops platform for forward deployed engineers,Onboarding automation,onboarding,broader HR ops
+Cactus,Summer 2025,3,True,Healthcare / Biotech,Infrastructure / Tooling,Search / Retrieval / Knowledge,Kernels & Engine for running AI on consumer devices.,,,
+Synthetic Society,Summer 2025,3,True,Other,Application,Applied AI / General Application,Synthetic Users to Simulate Real Users,,,
+Rid,Summer 2025,3,True,Other,Application,Forecasting / Decision Support,Sell with a text.,,,
+Pingo AI,Summer 2025,3,True,Education,Application,Applied AI / General Application,AI companion that helps you learn languages,,,
+Adaptional,Summer 2025,3,True,Financial Services / Fintech,Application,Other,AI underwriting for insurance,,,
+GETASAP,Summer 2025,3,True,Logistics / Supply Chain,Services-with-Software,Forecasting / Decision Support,8-hour Produce Distribution for Retailers of Any Size,Forecasting tool,forecast|scheduling,decision support platform
+Meteor,Summer 2025,3,True,Education,Workflow Automation,Autonomous Agent,An AI-Native Browser,,,
+Closera,Summer 2025,3,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,AI employees for commercial real estate,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Dedalus Labs,Summer 2025,3,True,Developer Tools,Workflow Automation,Autonomous Agent,Connect any LLM to any MCP tools and create complex agents in minutes.,Agent builder,deploy agents|agent platform|build agents,horizontal agent infrastructure
+Acrely,Summer 2025,3,True,Real Estate / Construction,Application,Voice AI,Enterprise Voice Agents,Voice agent,voice agent|ai phone|call center,full contact center replacement
+The Prompting Company,Summer 2025,3,True,Other,Application,Forecasting / Decision Support,We help products get mentioned in ChatGPT.,,,
+MangoDesk,Summer 2025,3,True,Other,Data Layer,Applied AI / General Application,Simple platform to create data for AI,LLM evals,eval|evaluation,observability + governance layer
+Halluminate,Summer 2025,3,True,Financial Services / Fintech,Evaluation / Observability,Evaluation / Testing / Observability,Data and RL environments to automate knowledge work,LLM evals,eval|evaluation,observability + governance layer
+TraceRoot.AI,Summer 2025,3,True,Sales / Marketing,Workflow Automation,Autonomous Agent,Open source AI agents auto-fix your production bugs,,,
+AgentMail,Summer 2025,3,True,Other,Infrastructure / Tooling,Autonomous Agent,Email Inboxes for AI Agents,,,
+truthsystems,Summer 2025,3,True,Legal,Infrastructure / Tooling,Autonomous Agent,Automatically blocking risky behavior with real-time governance agents,Onboarding automation,onboarding,broader HR ops
+Blank Bio,Summer 2025,3,True,Healthcare / Biotech,Data Layer,Applied AI / General Application,RNA-based AI for better drugs and smarter clinical trials.,Training data,data labeling|annotation|synthetic data,vertical model ops
+Astor,Summer 2025,3,True,Financial Services / Fintech,Application,Autonomous Agent,AI advisor for retail investors,,,
+Lanesurf,Summer 2025,3,True,Logistics / Supply Chain,Application,Voice AI,Voice AI for booking freight,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+gitdot,Summer 2025,3,False,Other,Application,Other,A better GItHub,,,
+Golpo,Summer 2025,3,True,Healthcare / Biotech,Application,Other,Most Powerful AI Video Gen Model for Explainer Videos From Documents,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Shor,Summer 2025,3,True,HR / Recruiting,Infrastructure / Tooling,Autonomous Agent,"The fastest, most affordable payroll for global teams",Support copilot,support ticket|customer support,full customer support automation
+Pond,Summer 2025,3,True,HR / Recruiting,Application,Applied AI / General Application,Superhuman for text messages,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Liva AI,Summer 2025,3,True,Healthcare / Biotech,Data Layer,Multimodal,Audio & Video Data,Training data,data labeling|annotation|synthetic data,vertical model ops
+Playgent,Summer 2025,3,True,Healthcare / Biotech,Workflow Automation,Copilot,Sandboxes for AI agents,Onboarding automation,onboarding,broader HR ops
+Verne Robotics,Summer 2025,3,True,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,AI models that teach robots new skills in hours,,,
+ZeroEval,Summer 2025,3,True,Financial Services / Fintech,Evaluation / Observability,Robotics / Embodied AI,Auto-optimizer for AI agents,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+ContextFort,Summer 2025,3,True,Security,Workflow Automation,Forecasting / Decision Support,Visibility and Controls for Browser Agents,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+datafruit,Summer 2025,3,True,Developer Tools,Infrastructure / Tooling,Autonomous Agent,AI DevOps Engineer,,,
+Topological,Summer 2025,3,True,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,Physics-based foundation models for CAD optimization.,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Lark,Summer 2025,3,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,Billing for modern pricing models,,,
+bitrig,Summer 2025,3,False,Other,Application,Applied AI / General Application,"Vibe code, test, and deploy Swift apps. All from your iPhone.",,,
+EffiGov,Summer 2025,3,True,Government / Public Sector,Application,Voice AI,The AI OS for Cities,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Design Arena,Summer 2025,3,True,Other,Evaluation / Observability,Evaluation / Testing / Observability,World's largest crowdsourced benchmark for AI-generated design,LLM evals,eval|evaluation,observability + governance layer
+Lotas,Summer 2025,3,True,Developer Tools,Workflow Automation,Applied AI / General Application,AI for Data Science and 3D,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Monarcha,Summer 2025,3,True,Logistics / Supply Chain,Workflow Automation,Applied AI / General Application,An expert for your spatial data,,,
+Overdrive Health,Summer 2025,3,True,Healthcare / Biotech,Workflow Automation,Voice AI,AI Powered Medical Billing,Claims processing,claims,broader healthcare admin platform
+Orange Slice,Summer 2025,3,True,Sales / Marketing,Workflow Automation,Autonomous Agent,Agentic sales enrichment spreadsheet,,,
+Nuntius,Summer 2025,3,True,Other,Infrastructure / Tooling,Other,Making Models Follow Rules.,,,
+Wafer,Summer 2025,3,True,Horizontal / Multi-industry,Infrastructure / Tooling,Forecasting / Decision Support,AI that makes AI fast,Onboarding automation,onboarding,broader HR ops
+Panels,Summer 2025,3,True,Other,Data Layer,Voice AI,Audio Data for AI Labs,LLM evals,eval|evaluation,observability + governance layer
+Qualify.bot,Summer 2025,3,True,Financial Services / Fintech,Workflow Automation,Voice AI,AI phone agents for Commercial Lending ,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Cyberdesk,Summer 2025,3,True,Healthcare / Biotech,Workflow Automation,Robotics / Embodied AI,Self learning computer use agent for developers,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Janet AI,Summer 2025,3,True,Developer Tools,Evaluation / Observability,Applied AI / General Application,The AI-Native Jira,LLM evals,eval|evaluation,observability + governance layer
+Lilac,Summer 2025,3,True,Logistics / Supply Chain,Infrastructure / Tooling,Other,Spot GPUs that use idle GPUs from enterprises,Security tool,security|pentest|red team,broader cyber ops platform
+Imprezia,Summer 2025,3,True,Sales / Marketing,Infrastructure / Tooling,Forecasting / Decision Support,The World's First AI Ad Network.,,,
+Alter,Summer 2025,3,True,Security,Evaluation / Observability,Evaluation / Testing / Observability,Secure access control and authorization platform for agent workflows,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+OnDeck AI,Summer 2025,3,True,Sales / Marketing,Workflow Automation,Robotics / Embodied AI,"Analyze any footage, without training a model",Security tool,security|pentest|red team,broader cyber ops platform
+Skope,Summer 2025,3,True,Legal,Workflow Automation,Applied AI / General Application,Build a more profitable law firm with AI.,,,
+Frizzle,Summer 2025,3,True,Education,Application,Other,AI Grading for Teachers,,,
+DeepGrove,Summer 2025,3,False,Other,Application,Other,Frontier Intelligence. On Any Device.,,,
+Proliferate,Summer 2025,3,True,Developer Tools,Workflow Automation,Autonomous Agent,The autonomous engineering organization,,,
+Sagekit,Summer 2025,3,True,Other,Workflow Automation,Applied AI / General Application,AI workspace for research and writing,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Stockline,Summer 2025,3,True,Sales / Marketing,Workflow Automation,Applied AI / General Application,AI-native ERP for food wholesalers,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+DeepAware AI,Summer 2025,3,True,Sales / Marketing,Infrastructure / Tooling,Robotics / Embodied AI,Help AI data centers unlock more compute and become more efficient,,,
+Tesora,Summer 2025,3,True,Manufacturing / Industrial,Application,Applied AI / General Application,AI-Native Software for Operations and Finance Teams,,,
+Kestroll,Summer 2025,3,True,Financial Services / Fintech,Data Layer,Applied AI / General Application,,,,
+Pangolin,Summer 2025,3,False,Operations / Back Office,Services-with-Software,Document AI,"Identity-aware VPN and proxy for remote access to anything, anywhere.",,,
+CareSwift,Summer 2025,3,True,Healthcare / Biotech,Workflow Automation,Copilot,AI scribe for Ambulance Reports,Claims processing,claims,broader healthcare admin platform
+Wedge,Summer 2025,3,True,Healthcare / Biotech,Application,Autonomous Agent,Palantir for Healthcare AI Agents,,,
+Slashy,Summer 2025,3,True,Other,Workflow Automation,Copilot,Cursor for Email,,,
+cocreate,Summer 2025,3,True,Other,Workflow Automation,Applied AI / General Application,AI-native video production software that automates post-production,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+AgentHub,Summer 2025,3,True,Education,Evaluation / Observability,Evaluation / Testing / Observability,The simulation and evaluation engine for AI agents,Onboarding automation,onboarding,broader HR ops
+Nexa Labs,Summer 2025,3,True,Healthcare / Biotech,Application,Applied AI / General Application,Implantable microchips and AI for cattle monitoring,,,
+BootLoop,Summer 2025,3,True,Developer Tools,Workflow Automation,Robotics / Embodied AI,"Firmware in minutes, not months - rigorously tested on real hardware",Onboarding automation,onboarding,broader HR ops
+Stellon Labs,Summer 2025,3,True,Sales / Marketing,Application,Voice AI,Building tiny frontier AI models that run on edge devices,,,
+Kalinda,Summer 2025,3,True,Legal,Application,Forecasting / Decision Support,Deep research for class action law firms,,,
+Parachute,Summer 2025,3,True,Healthcare / Biotech,Evaluation / Observability,Evaluation / Testing / Observability,Infrastructure for hospitals to monitor and deploy clinical AI ,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Louiza Labs,Summer 2025,3,False,Healthcare / Biotech,Application,Other,Hebbia for Pharmaceutical Evidence,,,
+Doe,Summer 2025,3,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,"The boring stuff, handled. Everything else, supercharged.",Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+IronLedger.ai,Summer 2025,3,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,AI agents for property accounting,AP automation,ap automation|accounts payable,broader accounting ops
+Interface,Summer 2025,3,True,Developer Tools,Application,Other,The frontier lab for human simulation,,,
+Trace,Summer 2025,3,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,Workflow automation that routes tasks to humans and AI,,,
+Fulcrum,Summer 2025,3,True,Healthcare / Biotech,Evaluation / Observability,Autonomous Agent,The agentic debugger for AI systems,LLM evals,eval|evaluation,observability + governance layer
+b12 Labs,Summer 2025,3,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,Chemical Copilot for Pharma and Biotech,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Flai,Summer 2025,3,True,Sales / Marketing,Infrastructure / Tooling,Voice AI,We Bring Customers to Your Dealership,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Embedder,Summer 2025,3,True,Developer Tools,Workflow Automation,Robotics / Embodied AI,Cursor for Firmware,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Candytrail,Summer 2025,3,True,Healthcare / Biotech,Workflow Automation,Forecasting / Decision Support,"AI agents for in-person sales teams, starting with coaching",,,
+Epicenter,Summer 2025,3,True,HR / Recruiting,Workflow Automation,Voice AI,"Open-source, local-first apps that share a memory.",Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Channel3,Summer 2025,3,True,Developer Tools,Infrastructure / Tooling,Copilot,Database of every product on the internet,,,
+GhostEye,Summer 2025,3,True,Security,Application,Other,Security awareness that simulates real attacks,Security tool,security|pentest|red team,broader cyber ops platform
+Normal,Summer 2025,3,True,Manufacturing / Industrial,Infrastructure / Tooling,Robotics / Embodied AI,Deploying and integrating useful robots,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Comena,Summer 2025,3,True,Sales / Marketing,Workflow Automation,Robotics / Embodied AI,AI agents for distributors and manufacturers to automate order entry.,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+VibeFlow,Summer 2025,3,True,Other,Workflow Automation,Other,"Lovable, n8n and a database all in one platform ",,,
+Nozomio,Summer 2025,3,True,Developer Tools,Data Layer,Autonomous Agent,Context augmentation for agents,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Mimos,Summer 2025,3,True,Healthcare / Biotech,Infrastructure / Tooling,Forecasting / Decision Support,Helping companies rank in AI search,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+GoRiff,Summer 2025,3,True,Other,Application,Applied AI / General Application,Cursor for music production,,,
+Albacore Inc.,Summer 2025,3,False,Government / Public Sector,Application,Robotics / Embodied AI,Autonomous undersea vehicles to deter maritime invasions.,,,
+Solva,Summer 2025,3,True,Financial Services / Fintech,Workflow Automation,Forecasting / Decision Support,Automates insurance claims and stops incorrect payouts,Claims processing,claims,broader healthcare admin platform
+Phases,Summer 2025,3,True,Healthcare / Biotech,Workflow Automation,Robotics / Embodied AI,"Automating clinical trials, starting with patient recruitment.",Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Perseus Defense,Summer 2025,3,False,Government / Public Sector,Data Layer,Robotics / Embodied AI,America's Golden Dome for Drones,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Novaflow,Summer 2025,3,True,Healthcare / Biotech,Workflow Automation,Other,The AI data analyst for biology labs,,,
+Manufact (formerly mcp-use),Summer 2025,3,True,Developer Tools,Infrastructure / Tooling,Applied AI / General Application,Open source SDK & cloud infrastructure for MCP Servers & ChatGPT Apps ,,,
+Hyprnote,Summer 2025,3,True,Healthcare / Biotech,Application,Applied AI / General Application,AI meeting notes without strings attached,,,
+Relling,Summer 2025,3,True,Other,Infrastructure / Tooling,Robotics / Embodied AI,RL and Data Infrastructure for Robotics & World Models,,,
+Motives,Summer 2025,3,True,Developer Tools,Workflow Automation,Autonomous Agent,Consumer focus groups run by AI,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Finto,Summer 2025,3,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,AI accounting for enterprise finance teams,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Iron Grid,Summer 2025,3,True,Financial Services / Fintech,Application,Robotics / Embodied AI,AI Insurance for hardware.,Claims processing,claims,broader healthcare admin platform
+April,Summer 2025,3,True,Financial Services / Fintech,Application,Voice AI,Voice AI Executive Assistant,,,
+Autosana,Summer 2025,3,True,Developer Tools,Application,Autonomous Agent,AI Agents for Mobile & Web QA,,,
+Knowlify,Summer 2025,3,True,Education,Application,Other,Convert textual content into explainer videos in < 15s,Onboarding automation,onboarding,broader HR ops
+Omnara,Summer 2025,3,True,Developer Tools,Application,Copilot,Mobile & Voice Interface for Claude Code & Codex,,,
+Risely AI,Summer 2025,3,True,Sales / Marketing,Workflow Automation,Autonomous Agent,AI agents that automate administrative work across college campuses. ,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Minimal AI,Summer 2025,3,True,Customer Support,Data Layer,Autonomous Agent,AI Agents for E-commerce Customer Support,Support copilot,support ticket|customer support,full customer support automation
+Socratix AI,Summer 2025,3,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,AI coworkers for fraud and risk teams.,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Alara,Summer 2025,3,True,Healthcare / Biotech,Application,Other,Procurement Platform for Dental Offices,,,
+Floot,Summer 2025,3,True,Developer Tools,Infrastructure / Tooling,Applied AI / General Application,The easiest way for non-coders to build apps with AI.,Support copilot,support ticket|customer support,full customer support automation
+Idler,Summer 2025,3,True,Other,Application,Other,Reinforcement learning environments. ,,,
+Palace,Summer 2025,3,True,Logistics / Supply Chain,Workflow Automation,Robotics / Embodied AI,"Palace plans, coordinates, and executes daily ops for trucking fleets",,,
+Humoniq,Summer 2025,3,True,Customer Support,Workflow Automation,Autonomous Agent,AI-Native BPO for travel & transport,Support copilot,support ticket|customer support,full customer support automation
+Nautilus,Summer 2025,3,True,Sales / Marketing,Infrastructure / Tooling,Applied AI / General Application,AI platform to grow and to optimize car washes,,,
+Avelis Health,Summer 2025,3,True,Healthcare / Biotech,Workflow Automation,Voice AI,We audit medical claims for self-insured employers and health plans.,Claims processing,claims,broader healthcare admin platform
+PARES AI,Summer 2025,3,True,Sales / Marketing,Workflow Automation,Applied AI / General Application,Helping commercial real estate brokers find and close more deals.,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Altur,Summer 2025,3,True,Financial Services / Fintech,Workflow Automation,Voice AI,Voice AI Agents for Debt Collection,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Eden,Summer 2025,3,True,Sales / Marketing,Data Layer,Autonomous Agent,Autonomous Marketing AI for Ecommerce Brands,Support copilot,support ticket|customer support,full customer support automation
+Metis,Summer 2025,3,True,Other,Infrastructure / Tooling,Autonomous Agent,Infrastructure to build reliable agents,,,
+F4,Summer 2025,3,False,Manufacturing / Industrial,Evaluation / Observability,Document AI,Automating compliance checks for engineering drawings,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Sira,Summer 2025,3,True,HR / Recruiting,Workflow Automation,Voice AI,AI Native Rippling for Deskless Workers,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Opennote,Summer 2025,3,True,Education,Infrastructure / Tooling,Other,The notebook that thinks with you.,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+SigmanticAI,Summer 2025,3,True,HR / Recruiting,Evaluation / Observability,Applied AI / General Application,The Cursor for Chip Design - Delivering Silicon-Ready Chip Designs…,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Convexia,Summer 2025,3,True,Healthcare / Biotech,Evaluation / Observability,Evaluation / Testing / Observability,The world's first AI-maximalist pharma company,LLM evals,eval|evaluation,observability + governance layer
+Pleom,Summer 2025,3,True,HR / Recruiting,Workflow Automation,Applied AI / General Application,Agentic Business Intelligence,,,
+Locata,Summer 2025,3,True,Healthcare / Biotech,Workflow Automation,Voice AI,AI Referral Automation for Primary Care Clinics,Prior auth automation,prior authorization|prior auth,broader payer/provider ops
+Pally,Summer 2025,3,True,HR / Recruiting,Workflow Automation,Autonomous Agent,Intelligent Unified Inbox + Personal CRM,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Notte,Summer 2025,3,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,Reliable Web Agents for Enterprise,,,
+Hera,Summer 2025,3,True,HR / Recruiting,Workflow Automation,Other,AI Motion Designer,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Certus AI,Summer 2025,3,True,Healthcare / Biotech,Workflow Automation,Voice AI,Replacing the restaurant phone line with Voice AI,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Reacher,Summer 2025,3,True,Sales / Marketing,Workflow Automation,Forecasting / Decision Support,We automate creator marketing for the world's largest brands,,,
+Kernel,Summer 2025,3,True,Healthcare / Biotech,Infrastructure / Tooling,Evaluation / Testing / Observability,"Crazy fast, open source infra for AI agents to use the Internet",Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+dScribe AI,Summer 2025,3,True,Logistics / Supply Chain,System of Record / Full Stack Replacement,Robotics / Embodied AI,Computer vision for bulk inventory tracking,,,
+Okibi,Summer 2025,3,True,Other,Workflow Automation,Autonomous Agent,"Build AI coworkers using natural language, it's Lovable for agents",LLM evals,eval|evaluation,observability + governance layer
+Juxta,Summer 2025,3,True,Healthcare / Biotech,Data Layer,Robotics / Embodied AI,Building a GPS alternative 100x more powerful with no hardware needed.,Training data,data labeling|annotation|synthetic data,vertical model ops
+Flywheel AI,Summer 2025,3,True,HR / Recruiting,Workflow Automation,Robotics / Embodied AI,Waymo for excavators,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+stagewise,Summer 2025,3,True,Developer Tools,Workflow Automation,Applied AI / General Application,The frontend coding agent for real codebases.,,,
+Clodo,Summer 2025,3,True,Sales / Marketing,Data Layer,Copilot,Vibe GTM. Execute your outbound ideas with just a prompt,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Fleetline,Summer 2025,3,True,Logistics / Supply Chain,Data Layer,Forecasting / Decision Support,Optimizing fleet planning with data driven algorithms,Forecasting tool,forecast|scheduling,decision support platform
+Magnetic,Summer 2025,3,True,Financial Services / Fintech,Workflow Automation,Document AI,AI Tax Preparer for CPA firms,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Modelence,Summer 2025,3,True,Developer Tools,Infrastructure / Tooling,Evaluation / Testing / Observability,All-in-one TypeScript cloud for production AI apps,,,
+Perspectives Health,Summer 2025,3,True,Healthcare / Biotech,Workflow Automation,Forecasting / Decision Support,Automating away admin for behavioral health clinics,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Duranium,Summer 2025,3,False,Government / Public Sector,Application,Robotics / Embodied AI,Reshoring critical metal production,Security tool,security|pentest|red team,broader cyber ops platform
+TectoAI,Summer 2025,3,True,Healthcare / Biotech,Evaluation / Observability,Autonomous Agent,A Platform for AI Governance,Onboarding automation,onboarding,broader HR ops
+RowFlow,Summer 2025,3,True,Healthcare / Biotech,Workflow Automation,Applied AI / General Application,Replacing forms with AI conversations,Onboarding automation,onboarding,broader HR ops
+Munify,Summer 2025,3,False,Financial Services / Fintech,Application,Other,The Cross-Border Neobank for the Middle East,,,
+Interfere,Summer 2025,3,True,Other,Application,Other,Build software that never breaks,,,
+Spotlight Realty,Summer 2025,3,True,HR / Recruiting,Application,Forecasting / Decision Support,AI powered brokerage reducing residential rental commissions in NYC…,Onboarding automation,onboarding,broader HR ops
+Bizzy AI,Summer 2025,3,True,Other,Workflow Automation,Other,Bizzy works 24/7 so you never miss a lead.,,,
+Vulcan Technologies,Summer 2025,3,True,Legal,Infrastructure / Tooling,Autonomous Agent,AI regulatory drafting and compliance,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+NOSO LABS,Summer 2025,3,True,Healthcare / Biotech,Application,Autonomous Agent,Build AI agents for field technicians to diagnose and sell 10x better,,,
+Outrove,Summer 2025,3,True,HR / Recruiting,Application,Autonomous Agent,Ultra-realistic AI Recruiter,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Veritus,Summer 2025,3,True,Financial Services / Fintech,Workflow Automation,Voice AI,AI agents for the consumer lending industry,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Ruvo,Summer 2025,3,False,Financial Services / Fintech,Application,Other,The Global Dollar App for Brazil,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Avent,Summer 2025,3,True,Manufacturing / Industrial,Workflow Automation,Autonomous Agent,AI agents for industrial commerce,,,
+burnt,Summer 2025,3,True,Logistics / Supply Chain,Workflow Automation,Autonomous Agent,Agentic Operating System for Food Supply Chain,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Freya,Summer 2025,3,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,Voice AI for Enterprises,Claims processing,claims,broader healthcare admin platform
+Luminal,Summer 2025,3,True,Sales / Marketing,Infrastructure / Tooling,Document AI,Making AI run fast on any hardware.,,,
+RealRoots,Summer 2025,3,True,Consumer,Data Layer,Other,AI social app for women,,,
+Uplift AI,Summer 2025,3,True,Financial Services / Fintech,Application,Voice AI,Foundational Voice Models for regional languages,,,
+Paloma,Summer 2025,3,True,Sales / Marketing,Workflow Automation,Human-in-the-Loop Workflow,AI-native CRM for putting post-sales operations on autopilot,,,
+Blue,Summer 2025,3,True,Developer Tools,Application,Voice AI,The first voice assistant that can control every app on your iPhone,,,
+Nox Metals,Summer 2025,3,True,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,Supplying America's Industrial Base,,,
+F2,Summer 2025,3,True,Financial Services / Fintech,Evaluation / Observability,Applied AI / General Application,The AI platform for private markets investors,LLM evals,eval|evaluation,observability + governance layer
+OpenBuilder,Fall 2025,4,True,Developer Tools,Application,Forecasting / Decision Support,The vibe coding platform where builders actually finish.,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Goldbridge,Fall 2025,4,True,Financial Services / Fintech,Workflow Automation,Forecasting / Decision Support,Ramp for Real Estate,Security tool,security|pentest|red team,broader cyber ops platform
+Piggy Robotics,Fall 2025,4,True,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,Humanoid robots that do your chores for the price of an iPhone!,,,
+Fifth Door,Fall 2025,4,True,Other,Application,Applied AI / General Application,Create and play games with AI,,,
+Autonomous Technologies Group,Fall 2025,4,True,Financial Services / Fintech,Infrastructure / Tooling,Forecasting / Decision Support,Superintelligent financial advisor,Security tool,security|pentest|red team,broader cyber ops platform
+Prox,Fall 2025,4,True,Logistics / Supply Chain,Workflow Automation,Robotics / Embodied AI,AI agents for third-party logistics,Claims processing,claims,broader healthcare admin platform
+Parametric,Fall 2025,4,True,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,Robots for frontline physical labor — starting with laundry,Model infra,fine-tune|model hosting|inference platform,vertical model product
+Null Labs,Fall 2025,4,True,Manufacturing / Industrial,Infrastructure / Tooling,Robotics / Embodied AI,End-to-end Simulation for Defense Autonomy,,,
+Nori,Fall 2025,4,True,Healthcare / Biotech,Application,Other,AI health coach in your pocket,,,
+Fernstone,Fall 2025,4,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,Full-stack insurance brokerage for businesses. ,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Mixy,Fall 2025,4,True,HR / Recruiting,Workflow Automation,Forecasting / Decision Support,Make mashups without knowing how to DJ,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Digipals,Fall 2025,4,True,HR / Recruiting,Workflow Automation,Autonomous Agent,The future of Social in the age of AI,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Efference,Fall 2025,4,True,Manufacturing / Industrial,Infrastructure / Tooling,Robotics / Embodied AI,We build the eyes and visual cortex for robots.,,,
+Lapis,Fall 2025,4,True,Sales / Marketing,Workflow Automation,Autonomous Agent,"AI Image Ads for Meta, Linkedin, and Google",,,
+Semiotic,Fall 2025,4,True,Financial Services / Fintech,Application,Autonomous Agent,Studio-Grade Design at Scale,Onboarding automation,onboarding,broader HR ops
+Remedy,Fall 2025,4,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,AI Agents for Pharmacies,,,
+Brickanta,Fall 2025,4,True,Real Estate / Construction,Workflow Automation,Applied AI / General Application,"Construction's AI platform for bid analysis, estimation and…",Document extraction,document|invoice extraction|ocr,broader BPO replacement
+AirCaps,Fall 2025,4,True,Healthcare / Biotech,Application,Copilot,The AI copilot for in-person conversations.,,,
+Uplane,Fall 2025,4,True,Sales / Marketing,Workflow Automation,Applied AI / General Application,Replace marketing agencies with AI,,,
+Structured AI,Fall 2025,4,True,Real Estate / Construction,Evaluation / Observability,Autonomous Agent,AI workforce for Construction Engineering,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Parse,Fall 2025,4,False,Financial Services / Fintech,Workflow Automation,Other,Build an API to interact with any website.,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Brickwise,Fall 2025,4,True,Real Estate / Construction,Workflow Automation,Voice AI,AI property manager for landlords and estate agents,,,
+Parrot,Fall 2025,4,True,Education,Application,Voice AI,TikTok for language learning,,,
+MOVEdot,Fall 2025,4,True,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,AI Agents for Hardware Engineering,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Zavo,Fall 2025,4,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,AI Point of Sale for Restaurants ,Forecasting tool,forecast|scheduling,decision support platform
+Sylvian,Fall 2025,4,True,Healthcare / Biotech,Evaluation / Observability,Evaluation / Testing / Observability,Specialized AI Agents.,,,
+Nexus,Fall 2025,4,True,HR / Recruiting,Evaluation / Observability,Evaluation / Testing / Observability,We help non-technical teams build AI agents without engineers,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Bolna AI,Fall 2025,4,True,Financial Services / Fintech,Workflow Automation,Voice AI,Voice AI to enable India's next billion,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Hyperspell,Fall 2025,4,True,Developer Tools,Infrastructure / Tooling,Autonomous Agent,Memory for AI Agents,,,
+Scoop,Fall 2025,4,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,Automating regulatory submissions for life sciences,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Aspect,Fall 2025,4,True,Financial Services / Fintech,Evaluation / Observability,Search / Retrieval / Knowledge,AI Visual Understanding for Multimodal Data ,LLM evals,eval|evaluation,observability + governance layer
+Deeptrace,Fall 2025,4,True,Developer Tools,Workflow Automation,Autonomous Agent,AI agents for on-call,,,
+Locus,Fall 2025,4,True,Financial Services / Fintech,Evaluation / Observability,Autonomous Agent,Payment infrastructure for AI agents,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Alt-X,Fall 2025,4,True,Financial Services / Fintech,Evaluation / Observability,Document AI,Automation for institutional-grade financial modeling in Excel,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Caddy,Fall 2025,4,True,Other,Data Layer,Voice AI,The voice interface that works proactively for you,Forecasting tool,forecast|scheduling,decision support platform
+Sorce,Fall 2025,4,True,HR / Recruiting,Application,Autonomous Agent,Tinder for jobs,,,
+The Context Company,Fall 2025,4,True,Other,Data Layer,Evaluation / Testing / Observability,Monitor AI agents and understand user behavior,,,
+Dari,Fall 2025,4,True,Developer Tools,Workflow Automation,Robotics / Embodied AI,An API to build the most reliable browser use agents,,,
+Lunavo,Fall 2025,4,True,Logistics / Supply Chain,Workflow Automation,Robotics / Embodied AI,Lunavo is the AI assistant for carriers.,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Norra,Fall 2025,4,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,Automating equipment operations for nursing facilities,,,
+Kaigo Health,Fall 2025,4,True,Healthcare / Biotech,Infrastructure / Tooling,Robotics / Embodied AI,AI outpatient care workforce,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Koyal,Fall 2025,4,True,Real Estate / Construction,Application,Applied AI / General Application,Agentic AI Filmmaking Platform,,,
+PlayVision,Fall 2025,4,True,HR / Recruiting,Workflow Automation,Other,AI Moneyball for Sports,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Iris,Fall 2025,4,True,Consumer,Workflow Automation,Search / Retrieval / Knowledge,The Digital Extension of Yourself,,,
+Veria Labs,Fall 2025,4,True,Security,Evaluation / Observability,Autonomous Agent,Continuous AI pentesting that finds and fixes vulnerabilities,Security tool,security|pentest|red team,broader cyber ops platform
+Questom,Fall 2025,4,True,Customer Support,Workflow Automation,Autonomous Agent,AI Agents for B2B Sales,Forecasting tool,forecast|scheduling,decision support platform
+Cranston AI,Fall 2025,4,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,Full Stack AI Accounting Firm,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Hypercubic,Fall 2025,4,True,Financial Services / Fintech,Infrastructure / Tooling,Autonomous Agent,AI to maintain and modernize COBOL.,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Nessie,Fall 2025,4,True,Sales / Marketing,Data Layer,Applied AI / General Application,Shareable AI Brains for Everyone,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Wardstone,Fall 2025,4,True,Government / Public Sector,Workflow Automation,Other,Satellites for Missile Defense,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+AtlasGrid,Fall 2025,4,True,Security,Application,Applied AI / General Application,Accelerate Product Iteration,Onboarding automation,onboarding,broader HR ops
+hillclimb,Fall 2025,4,True,HR / Recruiting,Data Layer,Document AI,The world's first human superintelligence community,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Flick,Fall 2025,4,True,Education,Workflow Automation,Applied AI / General Application,"Figma + Cursor, for AI Filmmaking",Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Semble AI,Fall 2025,4,True,Real Estate / Construction,Workflow Automation,Autonomous Agent,Autonomous building-system design for construction companies.,Security tool,security|pentest|red team,broader cyber ops platform
+Mod AI,Fall 2025,4,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,The First AI Email Client for Accounting,AP automation,ap automation|accounts payable,broader accounting ops
+SellRaze,Fall 2025,4,True,Security,Infrastructure / Tooling,Applied AI / General Application,The fastest way to sell online.,LLM evals,eval|evaluation,observability + governance layer
+Lakonia,Fall 2025,4,True,Government / Public Sector,Infrastructure / Tooling,Applied AI / General Application,Delivering AI-powered situational awareness in tactical environments.,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Nivara,Fall 2025,4,True,Developer Tools,Infrastructure / Tooling,Applied AI / General Application,The intelligence layer for how your teams use AI,Code review copilot,code review,broader dev workflow orchestration
+AnswerThis,Fall 2025,4,True,Healthcare / Biotech,Application,Copilot,End-to-end workspace to accelerate scientific discovery,,,
+SF Tensor,Fall 2025,4,True,Developer Tools,Infrastructure / Tooling,Forecasting / Decision Support,Infrastructure for AI labs to focus on research.,,,
+Unsiloed AI,Fall 2025,4,True,Healthcare / Biotech,Evaluation / Observability,Document AI,API for parsing multimodal unstructured data,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Allus AI,Fall 2025,4,True,Manufacturing / Industrial,Vertical Model / Domain Model,Robotics / Embodied AI,Transforming manufacturing with our next-gen Vision Foundation Model,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Multifactor,Fall 2025,4,True,Security,Agent Platform,Autonomous Agent,"Zero-trust authentication, authorization, and auditing for AI agents",Security tool,security|pentest|red team,broader cyber ops platform
+Sciloop,Fall 2025,4,True,Education,Workflow Automation,Forecasting / Decision Support,AI Co-Scientist that automates ML experimentation and analysis.,,,
+LogosGuard,Fall 2025,4,True,Security,Evaluation / Observability,Evaluation / Testing / Observability,The risk management software for enterprises adopting AI,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Kestrel AI,Fall 2025,4,True,Security,Infrastructure / Tooling,Autonomous Agent,AI-Native Cloud Incident Response Platform,Security tool,security|pentest|red team,broader cyber ops platform
+Tensr,Fall 2025,4,True,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,Fully autonomous robotic factories,,,
+Agentic Fabriq,Fall 2025,4,True,Security,Infrastructure / Tooling,Autonomous Agent,Okta for Agents.,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Logical,Fall 2025,4,True,Government / Public Sector,Workflow Automation,Copilot,"A proactive desktop copilot. Clippy, but actually good.",Knowledge chatbot,knowledge base|ask questions over,enterprise search / knowledge layer
+Aleph Lab,Fall 2025,4,True,Education,Data Layer,Other,AI language buddy in the games kids love,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Articulate,Fall 2025,4,True,Real Estate / Construction,Workflow Automation,Voice AI,Automatic Construction Drawing Clash Detection ,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Redapto,Fall 2025,4,True,Financial Services / Fintech,Infrastructure / Tooling,Search / Retrieval / Knowledge,,Support copilot,support ticket|customer support,full customer support automation
+Captain,Fall 2025,4,True,Logistics / Supply Chain,Infrastructure / Tooling,Search / Retrieval / Knowledge,Accurate knowledge search that scales,LLM evals,eval|evaluation,observability + governance layer
+Sunflower,Fall 2025,4,True,Healthcare / Biotech,Application,Other,Building the Sobriety Platform for the future of Superintelligence. 🌻,,,
+Rovr,Fall 2025,4,True,Sales / Marketing,Workflow Automation,Search / Retrieval / Knowledge,AI FDE Engine that runs your engineering workflows,,,
+Bravi,Fall 2025,4,True,Customer Support,Workflow Automation,Applied AI / General Application,The AI operating system powering home services businesses,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+ComplyDo,Fall 2025,4,True,Legal,Workflow Automation,Other,Global Compliance for Enterprises,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Codyco,Fall 2025,4,True,Healthcare / Biotech,Application,Other,The AI Reservation Team for Hotel Groups,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Lexi,Fall 2025,4,True,Legal,Workflow Automation,Document AI,AI Associates for Corporate Law,Contract review,contract review,broader legal ops platform
+Compyle,Fall 2025,4,True,Developer Tools,Application,Autonomous Agent,The coding agent that actually collaborates with you,,,
+Selfin,Fall 2025,4,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,Building the first AI Bank,,,
+Casey,Fall 2025,4,True,Financial Services / Fintech,Workflow Automation,Document AI,Casey automates workflows for the insurance industry,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Play Health,Fall 2025,4,True,Healthcare / Biotech,Application,Applied AI / General Application,Perimenopause Care Platform,,,
+Thesis,Fall 2025,4,True,Financial Services / Fintech,Evaluation / Observability,Document AI,The AI discovery engine.,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Inspector,Fall 2025,4,True,Developer Tools,Data Layer,Applied AI / General Application,AI IDE for front-end development,,,
+Cortex AI,Fall 2025,4,True,Manufacturing / Industrial,Evaluation / Observability,Robotics / Embodied AI,Large-scale real-world robot & human data for embodied AI,LLM evals,eval|evaluation,observability + governance layer
+Pixley AI,Fall 2025,4,True,Education,Application,Forecasting / Decision Support,The first platform where parents & kids can co-create AI cartoon shows,,,
+Leadbay,Fall 2025,4,True,Sales / Marketing,Application,Other,Discover and qualify SMB leads that couldn't be found before.,,,
+Nucleo,Fall 2025,4,True,Healthcare / Biotech,Workflow Automation,Applied AI / General Application,The first Agentic platform for Oncology,,,
+Tornyol,Fall 2025,4,True,HR / Recruiting,Application,Robotics / Embodied AI,We build micro-drones that kill mosquitoes. ,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+s2.dev,Fall 2025,4,False,Horizontal / Multi-industry,Infrastructure / Tooling,Other,"API for unlimited, durable, real-time streams",,,
+Patent Watch,Fall 2025,4,True,Legal,Workflow Automation,Applied AI / General Application,AI for detecting patent infringements,,,
+Anto Biosciences,Fall 2025,4,True,Healthcare / Biotech,Evaluation / Observability,Forecasting / Decision Support,A Foundation Model for Microbial Communities.,,,
+Imagine AI,Fall 2025,4,True,Financial Services / Fintech,Infrastructure / Tooling,Applied AI / General Application,Your AI Clone for B2B Content,,,
+Expected Parrot,Fall 2025,4,True,Financial Services / Fintech,Services-with-Software,Applied AI / General Application,Simulate your customers with AI agents,,,
+Everest,Fall 2025,4,True,Customer Support,Workflow Automation,Autonomous Agent,AI employees for outsourced IT ,Support copilot,support ticket|customer support,full customer support automation
+Scott AI,Fall 2025,4,True,Developer Tools,Agent Platform,Forecasting / Decision Support,Agentic Workspace for Engineering Team Alignment,,,
+Aside,Fall 2025,4,True,HR / Recruiting,Application,Applied AI / General Application,Live answer copilot for enterprise tech sales,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+HireGlide,Fall 2025,4,True,HR / Recruiting,Application,Applied AI / General Application,The AI-native job board,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Zalos,Fall 2025,4,True,Financial Services / Fintech,Evaluation / Observability,Document AI,"Computer Agents for Finance tasks like reconciliation, in your system!",LLM evals,eval|evaluation,observability + governance layer
+Sourcebot,Fall 2025,4,True,Developer Tools,Infrastructure / Tooling,Autonomous Agent,Helping humans and AI agents understand massive codebases,Onboarding automation,onboarding,broader HR ops
+Spatial AI,Fall 2025,4,True,Horizontal / Multi-industry,Infrastructure / Tooling,Robotics / Embodied AI,Data for robot foundational models,,,
+Lua Global Inc,Fall 2025,4,True,Sales / Marketing,Agent Platform,Autonomous Agent,The mid-market agent platform,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Crunched,Fall 2025,4,True,Financial Services / Fintech,Workflow Automation,Document AI,Excel AI analyst for Power Users,Security tool,security|pentest|red team,broader cyber ops platform
+Narrative,Fall 2025,4,True,Developer Tools,Workflow Automation,Applied AI / General Application,AI-Powered Sports Highlights,,,
+Primer,Fall 2025,4,True,Sales / Marketing,Workflow Automation,Autonomous Agent,AI Product Demos,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Specific,Fall 2025,4,True,Developer Tools,Workflow Automation,Applied AI / General Application,Build and deploy production-ready backends without code,Security tool,security|pentest|red team,broader cyber ops platform
+Automax.ai,Fall 2025,4,True,Financial Services / Fintech,Workflow Automation,Evaluation / Testing / Observability,AI native real-estate appraisal firm,,,
+Clad Labs,Fall 2025,4,True,Developer Tools,Workflow Automation,Autonomous Agent,the brainrot ide,,,
+Absurd,Fall 2025,4,True,Sales / Marketing,Infrastructure / Tooling,Autonomous Agent,AI Brand and Performance Ads at Scale,,,
+Kalpa Labs,Fall 2025,4,True,Financial Services / Fintech,Infrastructure / Tooling,Voice AI,Scaling Generalist Speech models,LLM evals,eval|evaluation,observability + governance layer
+Metorial,Fall 2025,4,True,Developer Tools,Evaluation / Observability,Autonomous Agent,The infra layer for AI integrations.,Security tool,security|pentest|red team,broader cyber ops platform
+Arcten,Fall 2025,4,True,Sales / Marketing,Evaluation / Observability,Autonomous Agent,We make any product AI-native in an afternoon,,,
+Denki,Fall 2025,4,True,Financial Services / Fintech,Workflow Automation,Copilot,The full-stack AI financial audit firm,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Sava,Fall 2025,4,False,Legal,Application,Other,Building the future of trusts,,,
+Icarus,Fall 2025,4,False,Manufacturing / Industrial,Application,Other,Stratospheric birds for defense,,,
+Karumi,Fall 2025,4,True,Sales / Marketing,Application,Autonomous Agent,The Waymo of Personalized demos,,,
+Mantle,Fall 2025,4,True,Sales / Marketing,Workflow Automation,Forecasting / Decision Support,Build internal agents to automate back office work with one prompt,Support copilot,support ticket|customer support,full customer support automation
+Lemma,Fall 2025,4,True,Developer Tools,Evaluation / Observability,Evaluation / Testing / Observability,Continuous learning for AI agents,PR review assistant,pull request|pr review,broader dev workflow orchestration
+Exonic,Fall 2025,4,True,Healthcare / Biotech,Workflow Automation,Voice AI,Crowdsourcing drug discovery.,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Jarmin,Fall 2025,4,True,Horizontal / Multi-industry,Workflow Automation,Forecasting / Decision Support,24/7 Machine Learning Engineer employees,,,
+Castari,Fall 2025,4,True,Consumer,Evaluation / Observability,Autonomous Agent,Vercel for AI Agents – One click deploy for the Claude Agent SDK,,,
+Rovi Health,Fall 2025,4,True,Healthcare / Biotech,Workflow Automation,Applied AI / General Application,AI healthcare concierge for employees,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Miniswap,Fall 2025,4,False,Healthcare / Biotech,Workflow Automation,Applied AI / General Application,The Marketplace for Complex Hobbies,,,
+Freeport Markets,Fall 2025,4,True,Financial Services / Fintech,Infrastructure / Tooling,Forecasting / Decision Support,Turn tweets into trades,,,
+Boom AI,Fall 2025,4,True,Sales / Marketing,Workflow Automation,Autonomous Agent,AI growth team for e-commerce brands,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Telemetron,Fall 2025,4,True,Customer Support,Evaluation / Observability,Robotics / Embodied AI,Support and Operations Platform for Hardware Companies,Support copilot,support ticket|customer support,full customer support automation
+The Hog,Fall 2025,4,True,Sales / Marketing,Workflow Automation,Autonomous Agent,AI Demand Gen for Companies,,,
+Lightberry,Fall 2025,4,True,Manufacturing / Industrial,Application,Robotics / Embodied AI,The social brain for robots.,,,
+Bluma,Fall 2025,4,True,HR / Recruiting,Workflow Automation,Applied AI / General Application,AI short form content engine,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Forge Robotics,Fall 2025,4,True,Manufacturing / Industrial,Data Layer,Robotics / Embodied AI,A robotics intelligence system for metal fabrication,,,
+Amera,Fall 2025,4,True,Healthcare / Biotech,Workflow Automation,Document AI,Automating claims processing workflows for health insurance payers.,Claims processing,claims,broader healthcare admin platform
+DiligenceSquared,Fall 2025,4,True,Financial Services / Fintech,Evaluation / Observability,Applied AI / General Application,AI-powered market due diligence for investment decisions,Due diligence automation,due diligence,broader M&A/legal ops
+Velvet,Fall 2025,4,True,Other,Application,Other,Data for world models,,,
+Axial Composites Industries,Fall 2025,4,True,Manufacturing / Industrial,Application,Robotics / Embodied AI,Carbon Fiber Manufacturing at the Speed of Software,,,
+LunaBill,Fall 2025,4,True,Healthcare / Biotech,Workflow Automation,Voice AI,AI Voice callers for healthcare billing teams,Claims processing,claims,broader healthcare admin platform
+Claybird,Fall 2025,4,True,Developer Tools,Workflow Automation,Autonomous Agent,The full-stack AI ad company,Code review copilot,code review,broader dev workflow orchestration
+Fastshot,Fall 2025,4,True,Developer Tools,Infrastructure / Tooling,Autonomous Agent,Lovable for mobile apps,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Clicks,Fall 2025,4,True,Sales / Marketing,Workflow Automation,Autonomous Agent,Computer use agents to automate all back-office work,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Dome,Fall 2025,4,False,Financial Services / Fintech,Infrastructure / Tooling,Forecasting / Decision Support,"A unified API for prediction markets, like Kalshi and Polymarket",Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+MarkIt,Fall 2025,4,True,Logistics / Supply Chain,Workflow Automation,Autonomous Agent,AI Agents for Trade Compliance - Saving Companies from Tariffs,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Zarna,Fall 2025,4,True,Financial Services / Fintech,Evaluation / Observability,Copilot,AI Associates for Private Capital ,LLM evals,eval|evaluation,observability + governance layer
+Moss,Fall 2025,4,True,Sales / Marketing,Workflow Automation,Voice AI,Real-time semantic search for Conversational AI,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Bear,Fall 2025,4,True,Sales / Marketing,Workflow Automation,Forecasting / Decision Support,Marketing Stack for AI Agents,Onboarding automation,onboarding,broader HR ops
+Fixpoint,Fall 2025,4,True,HR / Recruiting,Data Layer,Evaluation / Testing / Observability,Uber for AI trainers and human-in-the-loop supervisors,Contract review,contract review,broader legal ops platform
+Openroll,Fall 2025,4,True,Sales / Marketing,Workflow Automation,Autonomous Agent,AI-Native Workday,,,
+Rivet,Fall 2025,4,True,Developer Tools,Application,Applied AI / General Application,Visual editor to design in production code,,,
+item,Fall 2025,4,True,Sales / Marketing,Workflow Automation,Autonomous Agent,The AI-Native CRM that works for you,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Mayflower,Fall 2025,4,True,Legal,Workflow Automation,Applied AI / General Application,AI plug-in that automates HR immigration screening and compliance,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Zephyr Fusion,Fall 2025,4,False,Manufacturing / Industrial,Infrastructure / Tooling,Document AI,Powering tomorrow's industrial revolution in space,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+JSX Tool,Fall 2025,4,True,Developer Tools,Workflow Automation,Applied AI / General Application,AI-First In-Browser IDE for React Development,,,
+Bidflow,Winter 2026,5,True,Real Estate / Construction,Infrastructure / Tooling,Copilot,AI Copilot for Electrical Estimating,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+"Galactic Resource Utilization Space, Inc. (GRU Space)",Winter 2026,5,False,Manufacturing / Industrial,Infrastructure / Tooling,Other,Building the First Hotel on the Moon,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Autumn AI,Winter 2026,5,True,Financial Services / Fintech,Infrastructure / Tooling,Forecasting / Decision Support,Stalk your prospects at scale.,Security tool,security|pentest|red team,broader cyber ops platform
+Velum Labs,Winter 2026,5,True,Sales / Marketing,Infrastructure / Tooling,Search / Retrieval / Knowledge,Firewall that controls access to information across AI and humans,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Travo,Winter 2026,5,True,Financial Services / Fintech,Data Layer,Applied AI / General Application,We use AI to collect and analyze real estate data,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Oxus,Winter 2026,5,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,AI-powered automation for internal audit workflows,Onboarding automation,onboarding,broader HR ops
+Voltair,Winter 2026,5,False,Real Estate / Construction,Infrastructure / Tooling,Robotics / Embodied AI,Self Charging Drones,,,
+Inviscid AI,Winter 2026,5,True,Manufacturing / Industrial,Infrastructure / Tooling,Forecasting / Decision Support,Real-time Building Simulations to Optimize Energy and Operational…,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Haladir,Winter 2026,5,True,Logistics / Supply Chain,Infrastructure / Tooling,Forecasting / Decision Support,AI-Enabled Mainframe Modernization and Code Translation.,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Mantis Biotechnology,Winter 2026,5,True,Healthcare / Biotech,Data Layer,Robotics / Embodied AI,The Infrastructure Powering Human-In-Computer Models,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+CatchBack Cards,Winter 2026,5,False,Financial Services / Fintech,Application,Other,a platform for maximizing the thrill of collecting trading cards,,,
+FullSeam,Winter 2026,5,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,FullSeam is an AI employee for finance and accounting teams.,AP automation,ap automation|accounts payable,broader accounting ops
+Corvera,Winter 2026,5,True,Logistics / Supply Chain,Workflow Automation,Autonomous Agent,Fully autonomous operations for CPG brands,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+ARC Prize Foundation,Winter 2026,5,True,Manufacturing / Industrial,Evaluation / Observability,Evaluation / Testing / Observability,AI benchmarks that measure general intelligence and inspire new ideas,,,
+Valgo,Winter 2026,5,True,Financial Services / Fintech,Application,Robotics / Embodied AI,Algorithmic safety validation tools for autonomy.,Claims processing,claims,broader healthcare admin platform
+Hlabs,Winter 2026,5,True,Logistics / Supply Chain,Application,Robotics / Embodied AI,Making an industrial supply chain for building robots in the USA,,,
+Origin,Winter 2026,5,True,Healthcare / Biotech,Evaluation / Observability,Applied AI / General Application,AI for safer cell & gene therapies,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Panta,Winter 2026,5,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,Commercial insurance brokerage run by AI agents. Scales like software.,Onboarding automation,onboarding,broader HR ops
+Tensol,Winter 2026,5,True,Developer Tools,Infrastructure / Tooling,Autonomous Agent,"AI Employees for Startups, Built on OpenClaw",,,
+Didit,Winter 2026,5,True,HR / Recruiting,Infrastructure / Tooling,Voice AI,All-in-one identity platform for fast human verification.,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Kita,Winter 2026,5,True,Financial Services / Fintech,Infrastructure / Tooling,Robotics / Embodied AI,Turn documents into signals for lenders,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Bits,Winter 2026,5,True,Healthcare / Biotech,Infrastructure / Tooling,Autonomous Agent,Fast and Safe OpenClaw on the cloud,Security tool,security|pentest|red team,broader cyber ops platform
+Ruma Care,Winter 2026,5,True,Healthcare / Biotech,Workflow Automation,Voice AI,We help clinics get patients on biologics faster,Prior auth automation,prior authorization|prior auth,broader payer/provider ops
+Lucent,Winter 2026,5,True,Education,Workflow Automation,Other,AI that automatically watches your session replays to detect bugs.,,,
+RunAnywhere,Winter 2026,5,True,Logistics / Supply Chain,Infrastructure / Tooling,Voice AI,The default way of running On-Device AI at Scale,,,
+Lance,Winter 2026,5,True,Sales / Marketing,Workflow Automation,Autonomous Agent,AI Agent Built for Hotel Operations,,,
+Sonarly,Winter 2026,5,True,Developer Tools,Workflow Automation,Autonomous Agent,The AI engineer for production,,,
+Axis,Winter 2026,5,True,Financial Services / Fintech,Application,Applied AI / General Application,Models for Monitoring Commodities Markets,,,
+Lexius,Winter 2026,5,True,Manufacturing / Industrial,Workflow Automation,Other,AI Crime Detection,Security tool,security|pentest|red team,broader cyber ops platform
+REV1,Winter 2026,5,True,Healthcare / Biotech,Data Layer,Robotics / Embodied AI,Shortening hardware design cycles by automating post-CAD work,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+10x Science,Winter 2026,5,True,Healthcare / Biotech,Infrastructure / Tooling,Applied AI / General Application,The AI-native platform for next-generation protein characterization.,Onboarding automation,onboarding,broader HR ops
+Sentrial,Winter 2026,5,True,Developer Tools,Evaluation / Observability,Evaluation / Testing / Observability,Production Monitoring for AI Agents,Support copilot,support ticket|customer support,full customer support automation
+LegalOS,Winter 2026,5,True,Legal,Services-with-Software,Autonomous Agent,The AI-powered law firm for complex work visas,,,
+Protent,Winter 2026,5,True,Healthcare / Biotech,Infrastructure / Tooling,Robotics / Embodied AI,AI intelligence for mission-critical operations,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+BaseFrame,Winter 2026,5,True,Operations / Back Office,Evaluation / Observability,Robotics / Embodied AI,AI agents for hardware design that catch risks and tradeoffs early,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Strand AI,Winter 2026,5,True,Healthcare / Biotech,Infrastructure / Tooling,Evaluation / Testing / Observability,Curated multimodal datasets for biology AI,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Beacon Health,Winter 2026,5,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,AI Agents for Primary Care,Prior auth automation,prior authorization|prior auth,broader payer/provider ops
+Burt,Winter 2026,5,True,Logistics / Supply Chain,Vertical Model / Domain Model,Autonomous Agent,Easily fine tune and deploy specialized models,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+ZeroSettle,Winter 2026,5,False,Financial Services / Fintech,Application,Other,Bypass the App Store tax and enable web-based purchases,Support copilot,support ticket|customer support,full customer support automation
+Kyten Technologies,Winter 2026,5,False,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,Custom aerospace-grade battery pack factory,,,
+Avoice,Winter 2026,5,True,Education,Workflow Automation,Applied AI / General Application,The AI Workspace For Architects,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+1code (21st.dev),Winter 2026,5,True,Developer Tools,Infrastructure / Tooling,Applied AI / General Application,Orchestration layer for coding agents,PR review assistant,pull request|pr review,broader dev workflow orchestration
+Cumulus Labs,Winter 2026,5,True,Healthcare / Biotech,Infrastructure / Tooling,Forecasting / Decision Support,The Optimized GPU Cloud,Forecasting tool,forecast|scheduling,decision support platform
+Verdex,Winter 2026,5,True,Financial Services / Fintech,Infrastructure / Tooling,Other,Asset Intelligence for Farmland,Claims processing,claims,broader healthcare admin platform
+AutoSitu,Winter 2026,5,True,Legal,Workflow Automation,Applied AI / General Application,AI-native workspace for municipal development review,,,
+MouseCat,Winter 2026,5,True,Financial Services / Fintech,Evaluation / Observability,Autonomous Agent,The AI Toolkit for Risk Teams,Knowledge chatbot,knowledge base|ask questions over,enterprise search / knowledge layer
+Skillsync,Winter 2026,5,True,HR / Recruiting,Application,Robotics / Embodied AI,Find anyone in open source,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+RoboDock,Winter 2026,5,True,Logistics / Supply Chain,Workflow Automation,Robotics / Embodied AI,Enabling autonomous EV and AV depot operations,Onboarding automation,onboarding,broader HR ops
+Luel,Winter 2026,5,True,Sales / Marketing,Infrastructure / Tooling,Robotics / Embodied AI,Turning everyday words and actions into usable training data.,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+CodeWisp,Winter 2026,5,True,Sales / Marketing,Workflow Automation,Applied AI / General Application,Anyone can create real games with AI,,,
+OctaPulse,Winter 2026,5,True,Manufacturing / Industrial,Workflow Automation,Robotics / Embodied AI,Robotics and computer vision to automate fish farming from hatchery…,,,
+Beyond Reach Labs,Winter 2026,5,False,Manufacturing / Industrial,Infrastructure / Tooling,Voice AI,Space solar arrays that grow to the size of a football field in orbit,,,
+DroneTector,Winter 2026,5,True,HR / Recruiting,Infrastructure / Tooling,Robotics / Embodied AI,Technology to detect and track hostile drones,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+RamAIn,Winter 2026,5,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,Super fast computer-use agents to automate complex workflows.,AR automation,accounts receivable|ar automation,broader accounting ops
+Arcline,Winter 2026,5,True,Legal,Application,Applied AI / General Application,Startup legal work handled by elite lawyers & same-day turnaround,,,
+Salus,Winter 2026,5,True,Customer Support,Evaluation / Observability,Evaluation / Testing / Observability,Guardrails to validate your agent's actions before they execute,Support copilot,support ticket|customer support,full customer support automation
+EigenPal,Winter 2026,5,True,Financial Services / Fintech,Evaluation / Observability,Evaluation / Testing / Observability,AI Document Workflows for Enterprises,Claims processing,claims,broader healthcare admin platform
+Sparkles,Winter 2026,5,True,Developer Tools,Application,Applied AI / General Application,Make everyone on your team an engineer,PR review assistant,pull request|pr review,broader dev workflow orchestration
+Ishiki Labs,Winter 2026,5,True,Sales / Marketing,Application,Multimodal,Building the Future of Multimodal AI,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Perfectly,Winter 2026,5,True,HR / Recruiting,Application,Applied AI / General Application,The AI-native Recruiting Operating System,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Orthogonal,Winter 2026,5,True,Financial Services / Fintech,Infrastructure / Tooling,Autonomous Agent,Agentic Payments for APIs,,,
+Q2Q,Winter 2026,5,True,Financial Services / Fintech,Evaluation / Observability,Autonomous Agent,We help private equity teams find acquisition targets faster,AI SDR / outbound,sdr|outbound|cold email,broader revenue operations
+Opalite Health,Winter 2026,5,True,Healthcare / Biotech,Workflow Automation,Voice AI,Solving language barriers in healthcare,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Compresr,Winter 2026,5,True,Other,Infrastructure / Tooling,Search / Retrieval / Knowledge,LLM-native context compression ,,,
+Unisson,Winter 2026,5,True,Customer Support,Workflow Automation,Robotics / Embodied AI,The AI product specialist for customer-facing teams,Onboarding automation,onboarding,broader HR ops
+Stilta,Winter 2026,5,True,Legal,Data Layer,Applied AI / General Application,Cursor for patent practitioners,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Laurence,Winter 2026,5,True,Sales / Marketing,Workflow Automation,Other,RL for performance marketing,,,
+Hex Security,Winter 2026,5,True,Security,Infrastructure / Tooling,Autonomous Agent,Agentic Offensive Security at Scale,Security tool,security|pentest|red team,broader cyber ops platform
+Pax Historia,Winter 2026,5,True,HR / Recruiting,Application,Applied AI / General Application,The first AI-powered grand strategy platform,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Rhizome AI,Winter 2026,5,True,Healthcare / Biotech,Infrastructure / Tooling,Document AI,Always know what the FDA thinks,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Prana,Winter 2026,5,True,Healthcare / Biotech,Infrastructure / Tooling,Other,An AI primary care doctor in your pocket,,,
+Cardboard,Winter 2026,5,True,Sales / Marketing,Infrastructure / Tooling,Multimodal,Agentic video editor,,,
+Jinba,Winter 2026,5,True,Financial Services / Fintech,Workflow Automation,Search / Retrieval / Knowledge,Automate any enterprise workflow through chat,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Seeing Systems,Winter 2026,5,True,Government / Public Sector,Workflow Automation,Robotics / Embodied AI,AI Drone Systems for Defence,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Synthetic Sciences,Winter 2026,5,True,Developer Tools,Infrastructure / Tooling,Autonomous Agent,AI co-scientists that run research end-to-end,LLM evals,eval|evaluation,observability + governance layer
+Visibl Semiconductors,Winter 2026,5,True,Other,Workflow Automation,Forecasting / Decision Support,AI agents for chip design.,,,
+Patientdesk.ai,Winter 2026,5,True,Healthcare / Biotech,Workflow Automation,Voice AI,AI voice agent for patient calls & admin workflows,Claims processing,claims,broader healthcare admin platform
+Chamber,Winter 2026,5,True,Sales / Marketing,Infrastructure / Tooling,Forecasting / Decision Support,Autopiloting your AI infrastructure,Forecasting tool,forecast|scheduling,decision support platform
+Fenrock AI (YC W26),Winter 2026,5,True,Healthcare / Biotech,Application,Autonomous Agent,The most powerful AI agents for Financial Crime Compliance,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Maywood,Winter 2026,5,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,AI for M&A,Due diligence automation,due diligence,broader M&A/legal ops
+Traverse,Winter 2026,5,True,Healthcare / Biotech,Data Layer,Other,Reinforcement learning environments for long horizon agent journeys,,,
+SideKit,Winter 2026,5,True,Other,Infrastructure / Tooling,Other,One package to take your mobile app to production. ,,,
+Ressl AI,Winter 2026,5,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,AI Transformation Partner,Forecasting tool,forecast|scheduling,decision support platform
+Robby,Winter 2026,5,True,Sales / Marketing,Application,Voice AI,Agentic revenue growth for home service businesses.,,,
+sitefire,Winter 2026,5,True,Sales / Marketing,Application,Forecasting / Decision Support,Marketing suite for the agentic web.,,,
+Forum,Winter 2026,5,False,Financial Services / Fintech,Application,Other,The first regulated exchange to trade on attention.,,,
+Human Archive,Winter 2026,5,True,Manufacturing / Industrial,Evaluation / Observability,Robotics / Embodied AI,Multimodal data provider for robotics learning,LLM evals,eval|evaluation,observability + governance layer
+Samora AI,Winter 2026,5,True,Healthcare / Biotech,Evaluation / Observability,Voice AI,Multilingual voice agents with safe human escalation when needed,Support copilot,support ticket|customer support,full customer support automation
+Caretta,Winter 2026,5,True,Sales / Marketing,Workflow Automation,Search / Retrieval / Knowledge,Realtime AI for Sales Calls,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Oximy,Winter 2026,5,True,Healthcare / Biotech,Infrastructure / Tooling,Applied AI / General Application,The system of record for enterprise AI usage.,Security tool,security|pentest|red team,broader cyber ops platform
+AxionOrbital Space,Winter 2026,5,True,Financial Services / Fintech,Evaluation / Observability,Evaluation / Testing / Observability,Foundation models for 24/7 Earth Observation,,,
+Mendral,Winter 2026,5,True,Developer Tools,Application,Other,AI DevOps Engineer,Code review copilot,code review,broader dev workflow orchestration
+Constellation Space,Winter 2026,5,True,Government / Public Sector,Workflow Automation,Applied AI / General Application,AI for space mission assurance. ,,,
+Byteport,Winter 2026,5,True,Other,Infrastructure / Tooling,Robotics / Embodied AI,Global upload acceleration for 1GB-100TB files.,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Pocket,Winter 2026,5,True,Legal,Workflow Automation,Voice AI,The world's best AI note-taking device and app,,,
+Bubble Lab,Winter 2026,5,True,Operations / Back Office,Workflow Automation,Other,"Prompt once, automate forever.",,,
+Polymath,Winter 2026,5,True,Manufacturing / Industrial,Evaluation / Observability,Autonomous Agent,Long-horizon RL,LLM evals,eval|evaluation,observability + governance layer
+Voxel Energy,Winter 2026,5,True,Manufacturing / Industrial,Infrastructure / Tooling,Voice AI,Energy independent data centers with solar and repurposed batteries. ,,,
+Arzule,Winter 2026,5,True,Other,Application,Autonomous Agent,AI for B2B Partnership Intelligence,,,
+Servo7,Winter 2026,5,True,Manufacturing / Industrial,Data Layer,Robotics / Embodied AI,Industry Robots - Ready to Work,Onboarding automation,onboarding,broader HR ops
+Ditto Biosciences,Winter 2026,5,True,Healthcare / Biotech,Application,Applied AI / General Application,Evolutionary therapies for autoimmune disease,,,
+Sequence Markets,Winter 2026,5,True,Financial Services / Fintech,Infrastructure / Tooling,Search / Retrieval / Knowledge,Smarter and faster trade execution for digital assets,Onboarding automation,onboarding,broader HR ops
+o11,Winter 2026,5,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,The Most Integrated M365 AI Suite,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Chasi,Winter 2026,5,True,Sales / Marketing,Infrastructure / Tooling,Autonomous Agent,"AI Concierge for Equipment sales, service & rentals",Forecasting tool,forecast|scheduling,decision support platform
+Balance,Winter 2026,5,True,Financial Services / Fintech,Workflow Automation,Autonomous Agent,Full-Stack AI Accounting,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Fort,Winter 2026,5,True,Logistics / Supply Chain,Application,Other,Wearable that tracks strength,,,
+General Legal,Winter 2026,5,True,Legal,Workflow Automation,Applied AI / General Application,The AI native law firm for growth stage companies,Contract review,contract review,broader legal ops platform
+Corelayer,Winter 2026,5,True,Financial Services / Fintech,Infrastructure / Tooling,Autonomous Agent,AI on-call engineer that debugs using data,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Booko,Winter 2026,5,True,Financial Services / Fintech,Workflow Automation,Other,Dynamic pricing for businesses that sell time slots,AI bookkeeping,accounting firm|bookkeeping,AI-native accounting firm
+Scout Out,Winter 2026,5,True,Real Estate / Construction,Workflow Automation,Applied AI / General Application,AI generated proposals for residential construction projects,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Crow,Winter 2026,5,True,Developer Tools,Evaluation / Observability,Evaluation / Testing / Observability,Let users control your app through chat,,,
+Squid,Winter 2026,5,True,Manufacturing / Industrial,Infrastructure / Tooling,Document AI,AI-powered grid planning in your browser 🦑 (squid.energy),,,
+Fed10,Winter 2026,5,True,HR / Recruiting,System of Record / Full Stack Replacement,Autonomous Agent,AI agents that replace your policy consultants,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+BeeSafe AI,Winter 2026,5,True,Financial Services / Fintech,Infrastructure / Tooling,Forecasting / Decision Support,Stopping Scams Before They Reach Your Customers,Compliance automation,compliance|soc 2|hipaa audit,broader governance platform
+Moda,Winter 2026,5,True,Financial Services / Fintech,Infrastructure / Tooling,Autonomous Agent,Sentry for AI.,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+Maven,Winter 2026,5,True,Financial Services / Fintech,Infrastructure / Tooling,Voice AI,Payment infrastructure built for voice,Voice agent,voice agent|ai phone|call center,full contact center replacement
+Grade,Winter 2026,5,True,Financial Services / Fintech,Workflow Automation,Applied AI / General Application,Payroll for performance,,,
+Veriad,Winter 2026,5,True,Sales / Marketing,Workflow Automation,Autonomous Agent,AI compliance officers,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Vela,Winter 2026,5,True,Legal,Services-with-Software,Voice AI,The AI Scheduling Assistant that truly knows you.,Sourcing copilot,recruit|applicant tracking|ats,broader talent/HR ops
+VOYGR,Winter 2026,5,True,Sales / Marketing,Workflow Automation,Robotics / Embodied AI,Real-world place intelligence for AI apps and agents,,,
+SpotPay,Winter 2026,5,False,Financial Services / Fintech,Infrastructure / Tooling,Other,Cross-border Personal Finance on Stablecoins,,,
+Pollinate,Winter 2026,5,True,Operations / Back Office,Workflow Automation,Autonomous Agent,AI Agents for the supply chain.,Forecasting tool,forecast|scheduling,decision support platform
+Ritivel,Winter 2026,5,True,Healthcare / Biotech,Workflow Automation,Autonomous Agent,AI-native platform for regulatory document submission,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Zymbly,Winter 2026,5,True,Other,Workflow Automation,Forecasting / Decision Support,Automates admin for aircraft technicians,Document extraction,document|invoice extraction|ocr,broader BPO replacement
+Librar Labs,Winter 2026,5,True,Education,Infrastructure / Tooling,Applied AI / General Application,Intelligence for physical knowledge starting with libraries. Worlds…,,,
+GrazeMate,Winter 2026,5,True,Sales / Marketing,Infrastructure / Tooling,Robotics / Embodied AI,Robot Cowboys that Herd Cattle with AI Drones,Onboarding automation,onboarding,broader HR ops
+DAIVIN!,Winter 2026,5,False,Government / Public Sector,Data Layer,Search / Retrieval / Knowledge,"Tankless Dive Gear - Breath Autonomy at Sea, Land & Space",,,
+Aurorin CAD,Winter 2026,5,True,Other,Infrastructure / Tooling,Applied AI / General Application,We help hardware companies ship faster,,,
+Shofo,Winter 2026,5,True,Other,Infrastructure / Tooling,Multimodal,Common Crawl for Videos,,,
+Resonate,Winter 2026,5,True,Other,Workflow Automation,Autonomous Agent,The first AI-native messaging platform.,,,
+Condor Energy,Winter 2026,5,True,Financial Services / Fintech,Application,Forecasting / Decision Support,"Energy system enabling reliable, cheap and sustainable electricity…",Forecasting tool,forecast|scheduling,decision support platform
+Martini,Winter 2026,5,True,Other,Workflow Automation,Applied AI / General Application,Collaborative AI-native filmmaking for professionals,,,

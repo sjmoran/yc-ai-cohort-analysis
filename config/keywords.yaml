@@ -1,0 +1,218 @@
+# AI detection — determines whether a company is "genuinely AI-focused".
+# A company is flagged AI if it has any strong AI tag, OR description text
+# contains any strong AI phrase, OR it meets a threshold of weaker AI phrases.
+
+ai_detection:
+  strong_tags:
+    - "Artificial Intelligence"
+    - "AI"
+    - "Machine Learning"
+    - "Generative AI"
+    - "AI Assistant"
+    - "LLM"
+    - "Natural Language Processing"
+    - "Computer Vision"
+    - "Robotics"
+    - "Conversational AI"
+    - "AI Agents"
+    - "AI Agent"
+    - "AIOps"
+
+  strong_phrases:   # one is enough
+    - " ai "
+    - " ai-"
+    - "ai-powered"
+    - "ai-native"
+    - "ai agent"
+    - "ai agents"
+    - "llm"
+    - "large language model"
+    - "generative ai"
+    - "gen ai"
+    - "gpt-"
+    - "foundation model"
+    - "computer vision"
+    - "natural language processing"
+    - "speech-to-text"
+    - "text-to-speech"
+    - "agentic"
+    - "autonomous agent"
+    - "fine-tuning"
+    - "fine tuning"
+    - "vector database"
+    - "retrieval-augmented"
+
+  weak_phrases:     # need >= 2 of these, or 1 strong
+    - "automate"
+    - "automation"
+    - "intelligent"
+    - "machine learning"
+    - "neural"
+    - "model"
+    - "prediction"
+    - "classifier"
+
+# ---------------------------------------------------------------------------
+# Buzzword / language drift terms — tracked per cohort for trend analysis.
+# Keys are display labels, values are lists of pattern strings (substring match).
+# ---------------------------------------------------------------------------
+buzzwords:
+  "agent":              ["agent", "agentic"]
+  "copilot":            ["copilot", "co-pilot"]
+  "workflow":           ["workflow"]
+  "automation":         ["automat"]
+  "autonomous":         ["autonomous"]
+  "end-to-end":         ["end-to-end", "end to end"]
+  "enterprise":         ["enterprise"]
+  "compliance":         ["compliance", "hipaa", "soc 2", "fedramp"]
+  "security":           ["security", "secure"]
+  "voice":              ["voice", "speech"]
+  "vertical":           ["vertical"]
+  "horizontal":         ["horizontal"]
+  "platform":           ["platform"]
+  "infrastructure":     ["infrastructure"]
+  "knowledge":          ["knowledge base", "knowledge graph"]
+  "retrieval":          ["retrieval", "rag"]
+  "reasoning":          ["reasoning", "chain of thought"]
+  "human-in-the-loop":  ["human in the loop", "human-in-the-loop", "hitl"]
+  "on-prem":            ["on-prem", "on prem", "self-hosted", "air-gapped"]
+  "private":            ["private deployment", "vpc", "dedicated tenant"]
+  "audit":              ["audit"]
+  "fine-tuning":        ["fine-tune", "fine tuning", "finetune"]
+  "rag":                ["rag"]
+  "multimodal":         ["multimodal"]
+  "evaluation":         ["eval", "evaluation"]
+  "observability":      ["observability", "tracing", "monitoring llm"]
+  "eu ai act / regulation": ["ai act", "eu ai", "regulatory", "regulation"]
+  "mcp":                ["model context protocol", "mcp"]
+  "replaces headcount": ["replace", "replaces", "instead of hiring", "no need to hire"]
+  "services":           ["managed service", "done for you", "done-for-you", "white-glove"]
+
+# ---------------------------------------------------------------------------
+# Founder bio signal phrases (case-insensitive substring).
+# ---------------------------------------------------------------------------
+founder_signals:
+  ex_big_tech:
+    - "google"
+    - "meta "
+    - "facebook"
+    - "microsoft"
+    - "apple "
+    - "amazon"
+    - "aws "
+    - "netflix"
+    - "uber"
+    - "airbnb"
+    - "stripe"
+    - "databricks"
+    - "openai"
+    - "anthropic"
+    - "deepmind"
+    - "nvidia"
+    - "salesforce"
+    - "linkedin"
+    - "tiktok"
+    - "bytedance"
+    - "palantir"
+    - "tesla"
+    - "spacex"
+
+  research_ml:
+    - "phd"
+    - "ph.d"
+    - "postdoc"
+    - "research scientist"
+    - "research engineer"
+    - "ml engineer"
+    - "machine learning engineer"
+    - "ai research"
+    - "published at neurips"
+    - "neurips"
+    - "icml"
+    - "iclr"
+    - "cvpr"
+    - "acl "
+    - "emnlp"
+    - "publications in"
+
+  operator_gtm:
+    - "head of sales"
+    - "vp sales"
+    - "chief revenue"
+    - "head of marketing"
+    - "head of growth"
+    - "head of product"
+    - "vp product"
+    - "product manager"
+    - "chief of staff"
+    - "head of operations"
+    - "head of go-to-market"
+
+  domain_expert:
+    - "years as a"
+    - "practicing attorney"
+    - "practicing physician"
+    - "licensed nurse"
+    - "former cfo"
+    - "former cto"
+    - "former ceo"
+    - "ex-cfo"
+    - "ex-cto"
+    - "ex-doctor"
+    - "ex-lawyer"
+    - "ex-accountant"
+    - "worked at "
+
+  repeat_founder:
+    - "previously founded"
+    - "previous founder"
+    - "co-founder of"
+    - "founded "
+    - "second-time founder"
+    - "2nd-time founder"
+    - "third-time founder"
+    - "serial entrepreneur"
+    - "acquired by"
+    - "exit to "
+    - "sold to"
+    - "ipo "
+    - "public offering"
+
+  enterprise_bg:
+    - "oracle"
+    - "sap "
+    - "ibm "
+    - "cisco"
+    - "servicenow"
+    - "workday"
+    - "vmware"
+    - "dell "
+    - "hpe "
+    - "accenture"
+    - "deloitte"
+    - "mckinsey"
+    - "bain "
+    - "bcg "
+    - "pwc"
+    - "kpmg"
+    - "ey "
+
+  regulated_bg:
+    - "goldman sachs"
+    - "jp morgan"
+    - "morgan stanley"
+    - "bank of america"
+    - "citigroup"
+    - "pfizer"
+    - "moderna"
+    - "roche"
+    - "novartis"
+    - "merck"
+    - "fda"
+    - "ema "
+    - "nhs "
+    - "medicare"
+    - "epic systems"
+    - "cerner"
+    - "athenahealth"
+    - "hipaa"

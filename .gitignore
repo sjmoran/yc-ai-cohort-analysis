@@ -1,0 +1,20 @@
+# Cached HTTP responses — regenerable with `python main.py --no-cache`.
+# ~8 MB across 1,000+ files; excluded to keep the repo small and clean.
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.python-version
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,68 @@
+cohort_order,yc_batch,ai_pattern,count,total,share
+0,Winter 2024,Applied AI / General Application,53,215,0.24651162790697675
+0,Winter 2024,Autonomous Agent,27,215,0.12558139534883722
+0,Winter 2024,Other,27,215,0.12558139534883722
+0,Winter 2024,Forecasting / Decision Support,26,215,0.12093023255813953
+0,Winter 2024,Voice AI,18,215,0.08372093023255814
+0,Winter 2024,Copilot,17,215,0.07906976744186046
+0,Winter 2024,Robotics / Embodied AI,13,215,0.06046511627906977
+0,Winter 2024,Search / Retrieval / Knowledge,13,215,0.06046511627906977
+0,Winter 2024,Document AI,10,215,0.046511627906976744
+0,Winter 2024,Evaluation / Testing / Observability,8,215,0.037209302325581395
+0,Winter 2024,Fine-tuning / Hosting / Model Ops,3,215,0.013953488372093023
+1,Winter 2025,Autonomous Agent,32,151,0.2119205298013245
+1,Winter 2025,Applied AI / General Application,29,151,0.19205298013245034
+1,Winter 2025,Other,18,151,0.11920529801324503
+1,Winter 2025,Robotics / Embodied AI,15,151,0.09933774834437085
+1,Winter 2025,Voice AI,15,151,0.09933774834437085
+1,Winter 2025,Forecasting / Decision Support,12,151,0.07947019867549669
+1,Winter 2025,Evaluation / Testing / Observability,10,151,0.06622516556291391
+1,Winter 2025,Copilot,9,151,0.059602649006622516
+1,Winter 2025,Document AI,5,151,0.033112582781456956
+1,Winter 2025,Search / Retrieval / Knowledge,3,151,0.019867549668874173
+1,Winter 2025,Multimodal,2,151,0.013245033112582781
+1,Winter 2025,Human-in-the-Loop Workflow,1,151,0.006622516556291391
+2,Spring 2025,Autonomous Agent,36,134,0.26865671641791045
+2,Spring 2025,Applied AI / General Application,24,134,0.1791044776119403
+2,Spring 2025,Robotics / Embodied AI,15,134,0.11194029850746269
+2,Spring 2025,Other,14,134,0.1044776119402985
+2,Spring 2025,Forecasting / Decision Support,12,134,0.08955223880597014
+2,Spring 2025,Voice AI,9,134,0.06716417910447761
+2,Spring 2025,Search / Retrieval / Knowledge,8,134,0.05970149253731343
+2,Spring 2025,Copilot,6,134,0.04477611940298507
+2,Spring 2025,Evaluation / Testing / Observability,6,134,0.04477611940298507
+2,Spring 2025,Document AI,3,134,0.022388059701492536
+2,Spring 2025,Fine-tuning / Hosting / Model Ops,1,134,0.007462686567164179
+3,Summer 2025,Autonomous Agent,36,157,0.22929936305732485
+3,Summer 2025,Applied AI / General Application,31,157,0.19745222929936307
+3,Summer 2025,Other,19,157,0.12101910828025478
+3,Summer 2025,Voice AI,19,157,0.12101910828025478
+3,Summer 2025,Robotics / Embodied AI,18,157,0.11464968152866242
+3,Summer 2025,Forecasting / Decision Support,14,157,0.08917197452229299
+3,Summer 2025,Evaluation / Testing / Observability,8,157,0.050955414012738856
+3,Summer 2025,Copilot,6,157,0.03821656050955414
+3,Summer 2025,Document AI,2,157,0.012738853503184714
+3,Summer 2025,Search / Retrieval / Knowledge,2,157,0.012738853503184714
+3,Summer 2025,Human-in-the-Loop Workflow,1,157,0.006369426751592357
+3,Summer 2025,Multimodal,1,157,0.006369426751592357
+4,Fall 2025,Autonomous Agent,40,144,0.2777777777777778
+4,Fall 2025,Applied AI / General Application,29,144,0.2013888888888889
+4,Fall 2025,Robotics / Embodied AI,18,144,0.125
+4,Fall 2025,Forecasting / Decision Support,13,144,0.09027777777777778
+4,Fall 2025,Document AI,9,144,0.0625
+4,Fall 2025,Other,9,144,0.0625
+4,Fall 2025,Voice AI,9,144,0.0625
+4,Fall 2025,Evaluation / Testing / Observability,7,144,0.04861111111111111
+4,Fall 2025,Copilot,5,144,0.034722222222222224
+4,Fall 2025,Search / Retrieval / Knowledge,5,144,0.034722222222222224
+5,Winter 2026,Autonomous Agent,30,123,0.24390243902439024
+5,Winter 2026,Applied AI / General Application,24,123,0.1951219512195122
+5,Winter 2026,Robotics / Embodied AI,19,123,0.15447154471544716
+5,Winter 2026,Other,11,123,0.08943089430894309
+5,Winter 2026,Voice AI,11,123,0.08943089430894309
+5,Winter 2026,Forecasting / Decision Support,10,123,0.08130081300813008
+5,Winter 2026,Evaluation / Testing / Observability,7,123,0.056910569105691054
+5,Winter 2026,Search / Retrieval / Knowledge,5,123,0.04065040650406504
+5,Winter 2026,Multimodal,3,123,0.024390243902439025
+5,Winter 2026,Document AI,2,123,0.016260162601626018
+5,Winter 2026,Copilot,1,123,0.008130081300813009

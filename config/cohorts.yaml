@@ -1,0 +1,23 @@
+# Target cohorts, ordered chronologically.
+# `slug` is the yc-oss API batch slug.
+# `order` controls plotting order (ascending = older first).
+cohorts:
+  - name: "Winter 2024"
+    slug: "winter-2024"
+    order: 0
+    baseline: true
+  - name: "Winter 2025"
+    slug: "winter-2025"
+    order: 1
+  - name: "Spring 2025"
+    slug: "spring-2025"
+    order: 2
+  - name: "Summer 2025"
+    slug: "summer-2025"
+    order: 3
+  - name: "Fall 2025"
+    slug: "fall-2025"
+    order: 4
+  - name: "Winter 2026"
+    slug: "winter-2026"
+    order: 5

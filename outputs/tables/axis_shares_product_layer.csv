@@ -1,0 +1,47 @@
+cohort_order,yc_batch,product_layer,count,total,share
+0,Winter 2024,Workflow Automation,95,215,0.4418604651162791
+0,Winter 2024,Application,51,215,0.2372093023255814
+0,Winter 2024,Infrastructure / Tooling,35,215,0.16279069767441862
+0,Winter 2024,Evaluation / Observability,16,215,0.07441860465116279
+0,Winter 2024,Data Layer,11,215,0.05116279069767442
+0,Winter 2024,Agent Platform,2,215,0.009302325581395349
+0,Winter 2024,System of Record / Full Stack Replacement,2,215,0.009302325581395349
+0,Winter 2024,Vertical Model / Domain Model,2,215,0.009302325581395349
+0,Winter 2024,Services-with-Software,1,215,0.004651162790697674
+1,Winter 2025,Workflow Automation,61,151,0.40397350993377484
+1,Winter 2025,Application,36,151,0.23841059602649006
+1,Winter 2025,Infrastructure / Tooling,25,151,0.16556291390728478
+1,Winter 2025,Evaluation / Observability,18,151,0.11920529801324503
+1,Winter 2025,Data Layer,7,151,0.046357615894039736
+1,Winter 2025,Services-with-Software,3,151,0.019867549668874173
+1,Winter 2025,Vertical Model / Domain Model,1,151,0.006622516556291391
+2,Spring 2025,Workflow Automation,56,134,0.417910447761194
+2,Spring 2025,Infrastructure / Tooling,26,134,0.19402985074626866
+2,Spring 2025,Application,21,134,0.15671641791044777
+2,Spring 2025,Data Layer,14,134,0.1044776119402985
+2,Spring 2025,Evaluation / Observability,10,134,0.07462686567164178
+2,Spring 2025,Services-with-Software,6,134,0.04477611940298507
+2,Spring 2025,Agent Platform,1,134,0.007462686567164179
+3,Summer 2025,Workflow Automation,68,157,0.43312101910828027
+3,Summer 2025,Application,36,157,0.22929936305732485
+3,Summer 2025,Infrastructure / Tooling,26,157,0.16560509554140126
+3,Summer 2025,Data Layer,13,157,0.08280254777070063
+3,Summer 2025,Evaluation / Observability,12,157,0.07643312101910828
+3,Summer 2025,Services-with-Software,1,157,0.006369426751592357
+3,Summer 2025,System of Record / Full Stack Replacement,1,157,0.006369426751592357
+4,Fall 2025,Workflow Automation,66,144,0.4583333333333333
+4,Fall 2025,Application,24,144,0.16666666666666666
+4,Fall 2025,Infrastructure / Tooling,21,144,0.14583333333333334
+4,Fall 2025,Evaluation / Observability,20,144,0.1388888888888889
+4,Fall 2025,Data Layer,8,144,0.05555555555555555
+4,Fall 2025,Agent Platform,3,144,0.020833333333333332
+4,Fall 2025,Services-with-Software,1,144,0.006944444444444444
+4,Fall 2025,Vertical Model / Domain Model,1,144,0.006944444444444444
+5,Winter 2026,Workflow Automation,42,123,0.34146341463414637
+5,Winter 2026,Infrastructure / Tooling,41,123,0.3333333333333333
+5,Winter 2026,Application,17,123,0.13821138211382114
+5,Winter 2026,Evaluation / Observability,13,123,0.10569105691056911
+5,Winter 2026,Data Layer,6,123,0.04878048780487805
+5,Winter 2026,Services-with-Software,2,123,0.016260162601626018
+5,Winter 2026,System of Record / Full Stack Replacement,1,123,0.008130081300813009
+5,Winter 2026,Vertical Model / Domain Model,1,123,0.008130081300813009
