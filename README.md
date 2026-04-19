@@ -4,7 +4,9 @@
 
 > 1,014 companies. Six cohorts. A deterministic, inspectable classifier. Every number in every chart is traceable back to a row in a CSV and every label to a keyword match.
 
-Companion Medium article: *I Analyzed Every YC Company From Winter 2024 to Winter 2026. Here's What's Actually Changing.*
+📖 **Companion Medium article:** [*I Analyzed Every YC Company From Winter 2024 to Winter 2026. Here's What's Actually Changing*](https://medium.com/@sean.j.moran/i-analyzed-every-yc-company-from-winter-2024-to-winter-2026-heres-what-s-actually-changing-2e9d9d40d0da)
+
+> **If this dataset, the charts, or the analysis inform your own writing, research, or talks, please cite the Medium article.** That's the primary source of record for this work; the repository is the reproducibility backing.
 
 ---
 
@@ -248,8 +250,19 @@ MIT. If you use the dataset or charts, a link back is appreciated but not requir
 
 ## Citation
 
-If this analysis informs a piece of writing or research, something like:
+If this analysis informs a piece of writing, research, or a talk, please cite the Medium article as the primary source:
 
-> Moran, S. (2026). *YC AI Cohort Analysis: Winter 2024 → Winter 2026.* https://github.com/sjmoran/yc-ai-cohort-analysis
+> Moran, S. (2026). *I Analyzed Every YC Company From Winter 2024 to Winter 2026. Here's What's Actually Changing.* Medium. https://medium.com/@sean.j.moran/i-analyzed-every-yc-company-from-winter-2024-to-winter-2026-heres-what-s-actually-changing-2e9d9d40d0da
 
-is more than enough.
+BibTeX:
+
+```bibtex
+@misc{moran2026ycai,
+  author       = {Moran, Sean},
+  title        = {I Analyzed Every YC Company From Winter 2024 to Winter 2026. Here's What's Actually Changing.},
+  year         = {2026},
+  howpublished = {Medium},
+  url          = {https://medium.com/@sean.j.moran/i-analyzed-every-yc-company-from-winter-2024-to-winter-2026-heres-what-s-actually-changing-2e9d9d40d0da},
+  note         = {Code and data: \url{https://github.com/sjmoran/yc-ai-cohort-analysis}}
+}
+```
